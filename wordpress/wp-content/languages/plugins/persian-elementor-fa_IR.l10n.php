@@ -1,0 +1,2 @@
+<?php
+return ['x-generator'=>'GlotPress/4.1.0','translation-revision-date'=>'2020-03-01 17:02:36+0000','plural-forms'=>'nplurals=2; plural=n > 1;','project-id-version'=>'Plugins - المنتور فارسی - Stable (latest release)','language'=>'fa','messages'=>['فونت فارسی'=>'فونت فارسی','المنتور فارسی'=>'المنتور فارسی']];

@@ -1317,7 +1317,8 @@
           "isLinked": false
         },
         "background_background": "classic",
-        "background_color": "#FFFFFF"
+        "background_color": "#FFFFFF",
+        "css_id": "features"
       }
     },
     {

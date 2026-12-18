@@ -1,0 +1,1411 @@
+# Translation of Plugins - Angie – Agentic AI - Stable (latest release) in Persian
+# This file is distributed under the same license as the Plugins - Angie – Agentic AI - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-09-17 10:05:51+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: GlotPress/4.1.0\n"
+"Language: fa\n"
+"Project-Id-Version: Plugins - Angie – Agentic AI - Stable (latest release)\n"
+
+#: modules/wp-abilities/classes/mcp-adapter-ability-registration.php:93
+msgid "Angie-scoped MCP adapter tools exposed on the site MCP server."
+msgstr "ابزارهای آداپتور MCP در حوزه انجی که در سرور MCP سایت در دسترس قرار گرفته‌اند."
+
+#: modules/mcp/components/mcp-page.php:31
+#: modules/mcp/components/mcp-page.php:32
+msgid "MCP"
+msgstr "MCP"
+
+#: modules/wp-abilities/classes/mcp-adapter-ability-registration.php:211
+msgid "Read an Angie markdown guide resource by URI."
+msgstr "خواندن یک منبع راهنمای مارک‌داون انجی از طریق نشانی (URI)."
+
+#: modules/wp-abilities/classes/mcp-adapter-ability-registration.php:210
+msgid "Read Angie guide resource"
+msgstr "خواندن منبع راهنمای انجی"
+
+#: modules/wp-abilities/classes/mcp-adapter-ability-registration.php:173
+msgid "Execute an ability (Angie or third-party). Call get-ability-info for the same ability_name first."
+msgstr "اجرای یک توانایی (انجی یا شخص ثالث). ابتدا get-ability-info را برای همان ability_name فراخوانی کنید."
+
+#: modules/wp-abilities/classes/mcp-adapter-ability-registration.php:172
+msgid "Execute Angie ability"
+msgstr "اجرای توانایی انجی"
+
+#: modules/wp-abilities/classes/mcp-adapter-ability-registration.php:140
+msgid "Get input/output schema for an ability (Angie or third-party). Required before execute-ability."
+msgstr "دریافت طرحواره (Schema) ورودی/خروجی برای یک توانایی (انجی یا شخص ثالث). قبل از execute-ability الزامی است."
+
+#: modules/wp-abilities/classes/mcp-adapter-ability-registration.php:139
+msgid "Get Angie ability info"
+msgstr "دریافت اطلاعات توانایی انجی"
+
+#: modules/wp-abilities/classes/mcp-adapter-ability-registration.php:114
+msgid "Discover tool abilities on this site (Angie and third-party), answer-format instructions, and tool usage instructions for the site MCP server."
+msgstr "شناسایی توانایی‌های ابزار در این سایت (انجی و شخص ثالث)، دستورالعمل‌های قالب پاسخ، و دستورالعمل‌های استفاده از ابزار برای سرور MCP سایت."
+
+#: modules/wp-abilities/classes/mcp-adapter-ability-registration.php:113
+msgid "Discover Angie abilities"
+msgstr "شناسایی توانایی‌های انجی"
+
+#: modules/wp-abilities/classes/mcp-adapter-ability-registration.php:92
+msgid "Angie MCP"
+msgstr "انجی MCP"
+
+#: modules/wp-abilities/classes/markdown-resource.php:29
+msgid "Failed to read resource file."
+msgstr "خواندن پرونده منبع ناموفق بود."
+
+#. translators: %s: file path
+#: modules/wp-abilities/classes/markdown-resource.php:17
+msgid "Resource file not found: %s"
+msgstr "پرونده منبع یافت نشد: %s"
+
+#: modules/super-admin/classes/abilities-registrar.php:107
+msgid "Playbook for building Elementor pages via execute-php."
+msgstr "راهنمای گام‌به‌گام (Playbook) برای ساخت برگه‌های المنتور از طریق execute-php."
+
+#: modules/super-admin/classes/abilities-registrar.php:106
+msgid "Create Elementor page guide"
+msgstr "راهنمای ساخت برگه المنتور"
+
+#: modules/super-admin/classes/abilities-registrar.php:89
+msgid "Check whether Angie super admin is enabled."
+msgstr "بررسی فعال بودن مدیر کل انجی."
+
+#: modules/super-admin/classes/abilities-registrar.php:88
+msgid "Get super admin status"
+msgstr "دریافت وضعیت مدیر کل"
+
+#: modules/super-admin/classes/abilities-registrar.php:79
+msgid "File path relative to ABSPATH."
+msgstr "مسیر پرونده نسبت به ABSPATH."
+
+#: modules/super-admin/classes/abilities-registrar.php:72
+msgid "Read a file under ABSPATH."
+msgstr "خواندن یک پرونده در مسیر ABSPATH."
+
+#: modules/super-admin/classes/abilities-registrar.php:71
+msgid "Read file"
+msgstr "خواندن پرونده"
+
+#: modules/super-admin/classes/abilities-registrar.php:62
+msgid "Directory path relative to ABSPATH."
+msgstr "مسیر پوشه نسبت به ABSPATH."
+
+#: modules/super-admin/classes/abilities-registrar.php:55
+msgid "List entries in a directory under ABSPATH."
+msgstr "فهرست کردن ورودی‌های موجود در یک پوشه در مسیر ABSPATH."
+
+#: modules/super-admin/classes/abilities-registrar.php:54
+msgid "List directory"
+msgstr "فهرست کردن پوشه"
+
+#: modules/super-admin/classes/abilities-registrar.php:42
+msgid "PHP code to execute."
+msgstr "کد PHP برای اجرا."
+
+#: modules/super-admin/classes/abilities-registrar.php:35
+msgid "Execute PHP code on the server (super admin only)."
+msgstr "اجرای کد PHP روی سرور (فقط مدیر کل)."
+
+#: modules/super-admin/classes/abilities-registrar.php:34
+msgid "Execute PHP"
+msgstr "اجرای PHP"
+
+#: modules/super-admin/classes/abilities-registrar.php:22
+msgid "Direct server-side operations for Angie super admin."
+msgstr "عملیات مستقیم سمت سرور برای مدیر کل انجی."
+
+#: modules/super-admin/classes/abilities-registrar.php:21
+msgid "Super Admin"
+msgstr "مدیر کل"
+
+#: modules/elementor-core/components/abilities-registrar.php:122
+msgid "List registered Elementor library template types."
+msgstr "فهرست کردن انواع قالب‌های ثبت‌شده در کتابخانه المنتور."
+
+#: modules/elementor-core/components/abilities-registrar.php:121
+msgid "Get Elementor library template types"
+msgstr "دریافت انواع قالب کتابخانه المنتور"
+
+#: modules/elementor-core/components/abilities-registrar.php:112
+msgid "Template type slug to set."
+msgstr "نامک نوع قالب جهت تنظیم."
+
+#: modules/elementor-core/components/abilities-registrar.php:107
+msgid "Elementor library post ID."
+msgstr "شناسه نوشته کتابخانه المنتور."
+
+#: modules/elementor-core/components/abilities-registrar.php:98
+msgid "Sync elementor_library_type taxonomy for a library item."
+msgstr "همگام‌سازی طبقه‌بندی elementor_library_type برای یک مورد از کتابخانه."
+
+#: modules/elementor-core/components/abilities-registrar.php:97
+msgid "Sync Elementor library type"
+msgstr "همگام‌سازی نوع کتابخانه المنتور"
+
+#: modules/elementor-core/components/abilities-registrar.php:87
+msgid "List fonts available in Elementor."
+msgstr "فهرست کردن فونت‌های در دسترس در المنتور."
+
+#: modules/elementor-core/components/abilities-registrar.php:86
+msgid "Get Elementor kit fonts"
+msgstr "دریافت فونت‌های کیت المنتور"
+
+#: modules/elementor-core/components/abilities-registrar.php:76
+msgid "Get the schema for Elementor kit controls."
+msgstr "دریافت طرحواره (Schema) برای کنترل‌های کیت المنتور."
+
+#: modules/elementor-core/components/abilities-registrar.php:75
+msgid "Get Elementor kit schema"
+msgstr "دریافت طرحواره کیت المنتور"
+
+#: modules/elementor-core/components/abilities-registrar.php:66
+msgid "Custom global typography repeater."
+msgstr "تکرارکننده تایپوگرافی عمومی سفارشی."
+
+#: modules/elementor-core/components/abilities-registrar.php:62
+msgid "System typography repeater (_id: primary, secondary, text, accent)."
+msgstr "تکرارکننده تایپوگرافی سیستمی (_id: primary, secondary, text, accent)."
+
+#: modules/elementor-core/components/abilities-registrar.php:58
+msgid "Custom global colors repeater."
+msgstr "تکرارکننده رنگ‌های عمومی سفارشی."
+
+#: modules/elementor-core/components/abilities-registrar.php:54
+msgid "System colors repeater (_id: primary, secondary, text, accent)."
+msgstr "تکرارکننده رنگ‌های سیستمی (_id: primary, secondary, text, accent)."
+
+#: modules/elementor-core/components/abilities-registrar.php:46
+msgid "Patch the active Elementor Site Settings kit. Accepts any kit control key from Elementor tabs: global-colors (system_colors, custom_colors), global-typography (system_typography, custom_typography, default_generic_fonts), theme-style-typography, theme-style-buttons, theme-style-images, theme-style-form-fields, settings-site-identity (site_name, site_description, site_logo, site_favicon), settings-background, settings-layout (container_width, space_between_widgets, default_page_template, breakpoints), settings-lightbox, settings-page-transitions, settings-custom-css, plus keys added by plugins via elementor/kit/register_tabs. Values are merged into existing kit settings. Call angie/get-elementor-kit for current values and angie/get-elementor-kit-schema for field types and valid values before updating."
+msgstr "اصلاح بسته تنظیمات فعال سایت در المنتور (Kit). کلیدهای کنترلی کیت از تب‌های المنتور را می‌پذیرد: global-colors (system_colors, custom_colors)، global-typography (system_typography, custom_typography, default_generic_fonts)، theme-style-typography، theme-style-buttons، theme-style-images، theme-style-form-fields، settings-site-identity (site_name, site_description, site_logo, site_favicon)، settings-background، settings-layout (container_width, space_between_widgets, default_page_template, breakpoints)، settings-lightbox، settings-page-transitions، settings-custom-css، به علاوه کلیدهای اضافه‌شده توسط افزونه‌ها از طریق elementor/kit/register_tabs. مقادیر با تنظیمات فعلی کیت ادغام می‌شوند. پیش از به‌روزرسانی، برای مقادیر فعلی تابع angie/get-elementor-kit و برای انواع فیلدها و مقادیر معتبر تابع angie/get-elementor-kit-schema را فراخوانی کنید."
+
+#: modules/elementor-core/components/abilities-registrar.php:45
+msgid "Update Elementor kit"
+msgstr "به‌روزرسانی کیت المنتور"
+
+#: modules/elementor-core/components/abilities-registrar.php:35
+msgid "Get the active Elementor kit settings."
+msgstr "دریافت تنظیمات کیت فعال المنتور."
+
+#: modules/elementor-core/components/abilities-registrar.php:34
+msgid "Get Elementor kit"
+msgstr "دریافت کیت المنتور"
+
+#: modules/elementor-core/components/abilities-registrar.php:22
+msgid "Elementor kit settings and library template operations."
+msgstr "تنظیمات کیت المنتور و عملیات قالب‌های کتابخانه."
+
+#: modules/elementor-core/components/abilities-registrar.php:21
+msgid "Elementor Core"
+msgstr "هسته المنتور"
+
+#: modules/code-snippets/preview-settings/elementor-preview-settings.php:179
+msgid "elementor_preview_settings exceeds the maximum size (100KB)."
+msgstr "مقدار elementor_preview_settings از حداکثر اندازه مجاز (۱۰۰ کیلوبایت) فراتر رفته است."
+
+#: modules/code-snippets/preview-settings/elementor-preview-settings.php:171
+msgid "elementor_preview_settings could not be encoded as JSON."
+msgstr "امکان کدگذاری elementor_preview_settings به فرمت JSON وجود نداشت."
+
+#: modules/code-snippets/preview-settings/elementor-preview-settings.php:162
+msgid "elementor_preview_settings must be a JSON object."
+msgstr "مقدار elementor_preview_settings باید یک آبجکت JSON باشد."
+
+#: modules/code-snippets/classes/snippet-preview-template.php:68
+#: modules/code-snippets/preview-settings/elementor-preview-document.php:65
+msgid "Snippet preview is unavailable."
+msgstr "پیش‌نمایش قطعه‌کد در دسترس نیست."
+
+#: modules/code-snippets/classes/snippet-preview-template.php:60
+msgid "Snippet preview is available for Elementor widget snippets only."
+msgstr "پیش‌نمایش قطعه‌کد فقط برای قطعه‌کدهای ابزارک المنتور در دسترس است."
+
+#: modules/code-snippets/classes/snippet-preview-template.php:51
+msgid "Elementor required"
+msgstr "المنتور الزامی است"
+
+#: modules/code-snippets/classes/snippet-preview-template.php:50
+msgid "Elementor is required for snippet previews."
+msgstr "المنتور برای پیش‌نمایش‌های قطعه‌کد الزامی است."
+
+#: modules/code-snippets/classes/snippet-preview-template.php:43
+msgid "Forbidden"
+msgstr "ممنوع"
+
+#: modules/code-snippets/classes/snippet-preview-template.php:42
+msgid "You do not have permission to preview this snippet."
+msgstr "شما اجازه پیش‌نمایش این قطعه‌کد را ندارید."
+
+#: modules/code-snippets/classes/snippet-preview-template.php:35
+#: modules/code-snippets/classes/snippet-preview-template.php:61
+#: modules/code-snippets/classes/snippet-preview-template.php:69
+#: modules/code-snippets/preview-settings/elementor-preview-document.php:66
+msgid "Preview unavailable"
+msgstr "پیش‌نمایش در دسترس نیست"
+
+#: modules/code-snippets/classes/snippet-preview-template.php:34
+msgid "Snippet preview was not found."
+msgstr "پیش‌نمایش قطعه‌کد یافت نشد."
+
+#: modules/code-snippets/classes/list-table-manager.php:40
+msgid "Preview"
+msgstr "پیش‌نمایش"
+
+#: modules/code-snippets/classes/abilities-registrar.php:352
+msgid "Array of files with name and content."
+msgstr "آرایه‌ای از پرونده‌ها شامل نام و محتوا."
+
+#: modules/code-snippets/classes/abilities-registrar.php:333
+msgid "Snippet type."
+msgstr "نوع قطعه‌کد."
+
+#: modules/code-snippets/classes/abilities-registrar.php:306
+msgid "When and how to ask clarifying questions using the host ask tool."
+msgstr "زمان و چگونگی پرسیدن سوالات شفاف‌سازی با استفاده از ابزار پرسش میزبان."
+
+#: modules/code-snippets/classes/abilities-registrar.php:305
+msgid "Ask for snippet details"
+msgstr "درخواست جزئیات قطعه‌کد"
+
+#: modules/code-snippets/classes/abilities-registrar.php:296
+msgid "Guide for extending Elementor features via snippets."
+msgstr "راهنمای گسترش قابلیت‌های المنتور از طریق قطعه‌کدها."
+
+#: modules/code-snippets/classes/abilities-registrar.php:295
+msgid "Extend Elementor guide"
+msgstr "راهنمای توسعه المنتور"
+
+#: modules/code-snippets/classes/abilities-registrar.php:286
+msgid "Requirements for building Gutenberg blocks as snippets."
+msgstr "پیش‌نیازهای ساخت بلوک‌های گوتنبرگ به صورت قطعه‌کد."
+
+#: modules/code-snippets/classes/abilities-registrar.php:285
+msgid "Block requirements"
+msgstr "پیش‌نیازهای بلوک"
+
+#: modules/code-snippets/classes/abilities-registrar.php:276
+msgid "Requirements for building Elementor widgets as snippets."
+msgstr "پیش‌نیازهای ساخت ابزارک‌های المنتور به صورت قطعه‌کد."
+
+#: modules/code-snippets/classes/abilities-registrar.php:275
+msgid "Elementor widget requirements"
+msgstr "پیش‌نیازهای ابزارک المنتور"
+
+#: modules/code-snippets/classes/abilities-registrar.php:266
+msgid "Step-by-step workflow for creating and editing snippets."
+msgstr "گردش کار گام‌به‌گام برای ساخت و ویرایش قطعه‌کدها."
+
+#: modules/code-snippets/classes/abilities-registrar.php:265
+msgid "Workflow guide"
+msgstr "راهنمای گردش کار"
+
+#: modules/code-snippets/classes/abilities-registrar.php:256
+msgid "Basic instructions for creating and managing code snippets."
+msgstr "دستورالعمل‌های پایه‌ای برای ایجاد و مدیریت قطعه‌کدها."
+
+#: modules/code-snippets/classes/abilities-registrar.php:255
+msgid "Basic instructions"
+msgstr "دستورالعمل‌های پایه"
+
+#: modules/code-snippets/classes/abilities-registrar.php:241
+msgid "Check whether Angie snippet test mode is enabled."
+msgstr "بررسی فعال بودن حالت آزمایشی قطعه‌کد انجی."
+
+#: modules/code-snippets/classes/abilities-registrar.php:240
+msgid "Get dev mode status"
+msgstr "دریافت وضعیت حالت توسعه"
+
+#: modules/code-snippets/classes/abilities-registrar.php:214
+msgid "Validate snippet files without saving them."
+msgstr "اعتبارسنجی پرونده‌های قطعه‌کد بدون ذخیره‌سازی آن‌ها."
+
+#: modules/code-snippets/classes/abilities-registrar.php:213
+msgid "Validate snippet"
+msgstr "اعتبارسنجی قطعه‌کد"
+
+#: modules/code-snippets/classes/abilities-registrar.php:204
+msgid "Whether test mode should be enabled."
+msgstr "آیا حالت آزمایشی باید فعال باشد یا خیر."
+
+#: modules/code-snippets/classes/abilities-registrar.php:197
+msgid "Enable or disable Angie snippet test mode."
+msgstr "فعال یا غیرفعال‌سازی حالت آزمایشی قطعه‌کد انجی."
+
+#: modules/code-snippets/classes/abilities-registrar.php:196
+msgid "Set dev mode"
+msgstr "تنظیم حالت توسعه"
+
+#: modules/code-snippets/classes/abilities-registrar.php:177
+msgid "Publish snippet files to production."
+msgstr "انتشار پرونده‌های قطعه‌کد در محیط زنده (تولید)."
+
+#: modules/code-snippets/classes/abilities-registrar.php:176
+msgid "Publish snippet"
+msgstr "انتشار قطعه‌کد"
+
+#: modules/code-snippets/classes/abilities-registrar.php:167
+msgid "File name within the snippet."
+msgstr "نام پرونده در قطعه‌کد."
+
+#: modules/code-snippets/classes/abilities-registrar.php:155
+msgid "Read a single file from a snippet."
+msgstr "خواندن یک پرونده تکی از قطعه‌کد."
+
+#: modules/code-snippets/classes/abilities-registrar.php:154
+msgid "Get snippet file"
+msgstr "دریافت پرونده قطعه‌کد"
+
+#: modules/code-snippets/classes/abilities-registrar.php:145
+msgid "Elementor widget control values for iframe preview; merged with widget defaults. Required for best preview results — use Unsplash URLs for image/media controls. Generic placeholders are auto-filled when omitted."
+msgstr "مقادیر کنترل ابزارک المنتور برای پیش‌نمایش در آی‌فریم؛ ادغام‌شده با مقادیر پیش‌فرض ابزارک. برای کسب بهترین نتیجه پیش‌نمایش الزامی است — برای کنترل‌های تصویر/رسانه از نشانی‌های Unsplash استفاده کنید. در صورت وارد نکردن، متغیرهای عمومی به‌صورت خودکار تکمیل می‌شوند."
+
+#: modules/code-snippets/classes/abilities-registrar.php:141
+msgid "Optional snippet type to set."
+msgstr "نوع اختیاری قطعه‌کد برای تنظیم."
+
+#: modules/code-snippets/classes/abilities-registrar.php:129
+msgid "Update snippet files (merged with existing files). Must include main.php. For Elementor widgets, pass elementor_preview_settings for iframe preview (auto-filled with placeholders if omitted). When previewUrl is returned, follow previewInstruction and call angie-preview-widget directly."
+msgstr "به‌روزرسانی پرونده‌های قطعه‌کد (ادغام‌شده با پرونده‌های موجود). باید شامل main.php باشد. برای ابزارک‌های المنتور، پارامتر elementor_preview_settings را برای پیش‌نمایش در آی‌فریم ارسال کنید (در صورت عدم ارسال با متغیرها پر می‌شود). هنگامی که previewUrl بازگردانده شد، طبق دستورالعمل پیش‌نمایش اقدام کرده و angie-preview-widget را مستقیماً فراخوانی کنید."
+
+#: modules/code-snippets/classes/abilities-registrar.php:128
+msgid "Update snippet files"
+msgstr "به‌روزرسانی پرونده‌های قطعه‌کد"
+
+#: modules/code-snippets/classes/abilities-registrar.php:119
+msgid "Include file contents in the response."
+msgstr "گنجاندن محتوای پرونده در پاسخ."
+
+#: modules/code-snippets/classes/abilities-registrar.php:108
+msgid "List files for a snippet, optionally including file contents."
+msgstr "فهرست پرونده‌های یک قطعه‌کد، به‌صورت اختیاری شامل محتوای پرونده."
+
+#: modules/code-snippets/classes/abilities-registrar.php:107
+msgid "List snippet files"
+msgstr "فهرست پرونده‌های قطعه‌کد"
+
+#: modules/code-snippets/classes/abilities-registrar.php:95
+#: modules/code-snippets/classes/abilities-registrar.php:115
+#: modules/code-snippets/classes/abilities-registrar.php:136
+#: modules/code-snippets/classes/abilities-registrar.php:162
+#: modules/code-snippets/classes/abilities-registrar.php:184
+msgid "Snippet post ID."
+msgstr "شناسه نوشته قطعه‌کد."
+
+#: modules/code-snippets/classes/abilities-registrar.php:88
+msgid "Delete a snippet and its files."
+msgstr "حذف یک قطعه‌کد و پرونده‌های آن."
+
+#: modules/code-snippets/classes/abilities-registrar.php:87
+msgid "Delete snippet"
+msgstr "حذف قطعه‌کد"
+
+#: modules/code-snippets/classes/abilities-registrar.php:77
+msgid "Snippet title."
+msgstr "عنوان قطعه‌کد."
+
+#: modules/code-snippets/classes/abilities-registrar.php:70
+msgid "Create a new Angie code snippet post."
+msgstr "ایجاد یک نوشته جدید برای قطعه‌کد انجی."
+
+#: modules/code-snippets/classes/abilities-registrar.php:69
+msgid "Create snippet"
+msgstr "ایجاد قطعه‌کد"
+
+#: modules/code-snippets/classes/abilities-registrar.php:60
+msgid "Comma-separated deployment statuses to include."
+msgstr "وضعیت‌های استقرار جداشده با کاما جهت گنجاندن."
+
+#: modules/code-snippets/classes/abilities-registrar.php:56
+msgid "Filter by snippet type."
+msgstr "صافی بر اساس نوع قطعه‌کد."
+
+#: modules/code-snippets/classes/abilities-registrar.php:50
+msgid "List Angie code snippets with optional type and deployment status filters."
+msgstr "فهرست قطعه‌کدهای انجی با صافی‌های اختیاری نوع و وضعیت استقرار."
+
+#: modules/code-snippets/classes/abilities-registrar.php:49
+msgid "List snippets"
+msgstr "فهرست قطعه‌کدها"
+
+#: modules/code-snippets/classes/abilities-registrar.php:32
+msgid "Create, edit, and publish Angie code snippets."
+msgstr "ایجاد، ویرایش و انتشار قطعه‌کدهای انجی."
+
+#: modules/angie-agents/components/agents-page.php:95
+msgid "Loading agents…"
+msgstr "در حال بارگذاری عامل‌ها…"
+
+#: modules/code-snippets/classes/list-table-manager.php:53
+msgid "Revisions"
+msgstr "بازبینی‌ها"
+
+#: modules/super-admin/classes/rest-api-controller.php:218
+msgid "Failed to read file."
+msgstr "خواندن فایل ناموفق بود."
+
+#. translators: %d: max bytes
+#: modules/super-admin/classes/rest-api-controller.php:209
+msgid "File exceeds the %d byte read limit."
+msgstr "حجم فایل از محدودیت خواندن %d بایت بیشتر است."
+
+#: modules/super-admin/classes/rest-api-controller.php:200
+msgid "Path is not a file."
+msgstr "مسیر، فایل نیست."
+
+#: modules/super-admin/classes/rest-api-controller.php:163
+msgid "Failed to open directory."
+msgstr "باز کردن پوشه ناموفق بود."
+
+#: modules/super-admin/classes/rest-api-controller.php:154
+msgid "Path is not a directory."
+msgstr "مسیر، پوشه نیست."
+
+#: modules/super-admin/classes/rest-api-controller.php:150
+#: modules/super-admin/classes/rest-api-controller.php:196
+msgid "Path must resolve under ABSPATH."
+msgstr "مسیر باید در محدوده `ABSPATH` resolve شود."
+
+#: modules/super-admin/classes/rest-api-controller.php:139
+msgid "No PHP code provided."
+msgstr "هیچ کد PHP ارائه نشده است."
+
+#: modules/super-admin/classes/rest-api-controller.php:125
+msgid "Execution token is invalid or expired."
+msgstr "توکن اجرا نامعتبر است یا منقضی شده است."
+
+#: modules/super-admin/classes/rest-api-controller.php:121
+msgid "Super-admin execution token is required."
+msgstr "توکن اجرای ابرمدیر الزامی است."
+
+#: modules/consent-manager/components/consent-page.php:430
+msgid "Warning: Executing PHP directly from the root can bypass safety filters. Ensure your backups are current."
+msgstr "هشدار: اجرای مستقیم PHP از ریشه می‌تواند فیلترهای ایمنی را دور بزند. مطمئن شوید نسخه‌های پشتیبان شما به‌روز هستند."
+
+#: modules/consent-manager/components/consent-page.php:425
+msgid "Save"
+msgstr "ذخیره"
+
+#: modules/consent-manager/components/consent-page.php:418
+msgid "Disabled"
+msgstr "غیرفعال"
+
+#: modules/consent-manager/components/consent-page.php:415
+msgid "Default (Disabled)"
+msgstr "پیش‌فرض (غیرفعال)"
+
+#: modules/consent-manager/components/consent-page.php:411
+msgid "Super Admin mode state"
+msgstr "وضعیت حالت ابرمدیر"
+
+#: modules/consent-manager/components/consent-page.php:406
+msgid "Enable this to allow Angie to execute server-side PHP. This grants the power to perform one-time operations like bulk page creation and direct root-level edits. Handle with care."
+msgstr "برای اینکه Angie بتواند PHP سمت سرور را اجرا کند، این گزینه را فعال کنید. این قابلیت امکان انجام عملیات یک‌باره مانند ایجاد گروهی برگه‌ها و ویرایش مستقیم در سطح ریشه را فراهم می‌کند. با احتیاط از آن استفاده کنید."
+
+#: modules/consent-manager/components/consent-page.php:404
+msgid "Super Admin mode"
+msgstr "حالت ابرمدیر"
+
+#: modules/consent-manager/components/consent-page.php:398
+msgid "Additional Settings"
+msgstr "تنظیمات اضافی"
+
+#: modules/consent-manager/components/consent-page.php:218
+msgid "You do not have permission to change this setting."
+msgstr "شما مجوز تغییر این تنظیم را ندارید."
+
+#: modules/consent-manager/components/consent-page.php:163
+msgid "Super Admin mode was explicitly disabled by an administrator."
+msgstr "حالت ابرمدیر به‌طور صریح توسط مدیر غیرفعال شده است."
+
+#: modules/elementor-core/module.php:74
+msgid "Create"
+msgstr "ایجاد"
+
+#: modules/elementor-core/module.php:63
+msgid "Custom widgets"
+msgstr "ابزارک‌های سفارشی"
+
+#: modules/elementor-core/module.php:85
+msgid "Create custom widgets by describing what you need."
+msgstr "با توصیف آنچه که نیاز دارید، ابزارک‌های سفارشی ایجاد کنید."
+
+#. translators: %s: artifact ID
+#: modules/code-snippets/classes/rest-api-controller.php:526
+msgid "A different snippet already uses artifact ID %s."
+msgstr "یک قطعه‌کد دیگر از شناسه دارایی %s استفاده می‌کند."
+
+#: modules/code-snippets/classes/rest-api-controller.php:515
+msgid "This snippet is already linked to a cloud artifact. It cannot be re-linked."
+msgstr "این قطعه‌کد از قبل به یک دارایی ابری متصل شده است. امکان اتصال مجدد آن وجود ندارد."
+
+#: modules/code-snippets/classes/rest-api-controller.php:504
+msgid "This snippet was created by another user. You can only manage snippets you created. Shared snippet editing will be supported in the future."
+msgstr "این قطعه‌کد توسط کاربر دیگری ایجاد شده است. شما فقط می‌توانید قطعه‌کدهایی را که خودتان ساخته‌اید مدیریت کنید. ویرایش اشتراکی قطعه‌کدها در آینده پشتیبانی خواهد شد."
+
+#: modules/code-snippets/classes/post-type-manager.php:29
+msgid "Search Angie Code Snippets"
+msgstr "جستجوی قطعه‌کدهای Angie"
+
+#: modules/code-snippets/classes/post-type-manager.php:28
+msgid "View Angie Code Snippets"
+msgstr "نمایش قطعه‌کدهای Angie"
+
+#: modules/code-snippets/classes/post-type-manager.php:21
+#: modules/code-snippets/classes/post-type-manager.php:33
+msgid "Angie Code Snippets"
+msgstr "قطعه‌کدهای Angie"
+
+#: modules/code-snippets/classes/abilities-registrar.php:31
+#: modules/code-snippets/classes/post-type-manager.php:32
+#: modules/code-snippets/classes/post-type-manager.php:37
+msgid "Code Snippets"
+msgstr "قطعه‌کدها"
+
+#: modules/angie-agents/components/agents-page.php:110
+msgid "More gets done while your attention stays where it belongs."
+msgstr "کارهای بیشتری انجام می‌شود، در حالی که تمرکز شما همان‌جایی می‌ماند که باید باشد."
+
+#: modules/angie-agents/components/agents-page.php:108
+msgid "Run agents powered by real WordPress expertise and full context of your site."
+msgstr "عامل‌هایی را اجرا کنید که از تخصص واقعی وردپرس و درک کامل از زمینه سایت شما بهره می‌برند."
+
+#: modules/angie-agents/components/agents-page.php:105
+msgid "Agents are coming "
+msgstr "عامل‌ها در راه‌اند "
+
+#: modules/angie-agents/components/agents-page.php:105
+msgid "soon"
+msgstr "به زودی"
+
+#: modules/angie-agents/components/agents-page.php:113
+msgid "Notify me when it's ready"
+msgstr "وقتی آماده شد به من اطلاع بده"
+
+#. translators: 1: HTTP status code, 2: truncated response body
+#: modules/code-snippets/classes/snippet-validator.php:103
+msgid "Loopback validation returned HTTP %1$s: %2$s"
+msgstr "اعتبارسنجی Loopback این پاسخ HTTP را برگرداند: %1$s: %2$s"
+
+#: modules/code-snippets/classes/rest-api-controller.php:784
+msgid "Snippet renamed successfully."
+msgstr "نام قطعه‌کد با موفقیت تغییر کرد."
+
+#: modules/code-snippets/classes/rest-api-controller.php:777
+msgid "Failed to rename snippet."
+msgstr "تغییر نام قطعه‌کد ناموفق بود."
+
+#: modules/angie-agents/components/agents-page.php:102
+msgid "angie"
+msgstr "angie"
+
+#: modules/angie-agents/components/agents-page.php:29
+#: modules/angie-agents/components/agents-page.php:30
+msgid "Agents"
+msgstr "عامل‌ها"
+
+#. translators: %s: artifact ID
+#: modules/code-snippets/classes/rest-api-controller.php:574
+msgid "A snippet already exists for artifact ID %s."
+msgstr "از قبل یک قطعه‌کد برای شناسه دارایی %s وجود دارد."
+
+#: modules/consent-manager/components/consent-page.php:506
+msgid "Built in test mode first, so your website stays safe and you stay in control."
+msgstr "ابتدا در حالت آزمایشی ساخته می‌شود تا وب‌سایت شما ایمن بماند و کنترل در دست شما باشد."
+
+#: modules/consent-manager/components/consent-page.php:505
+msgid "Review before it goes live"
+msgstr "پیش از انتشار زنده بازبینی کنید"
+
+#: modules/consent-manager/components/consent-page.php:501
+msgid "Angie builds it"
+msgstr "Angie آن را می‌سازد"
+
+#: modules/consent-manager/components/consent-page.php:498
+msgid "Use plain language, a screenshot, or a URL to describe your vision."
+msgstr "برای توضیح ایده خود از زبان ساده، اسکرین‌شات یا نشانی اینترنتی استفاده کنید."
+
+#: modules/consent-manager/components/consent-page.php:497
+msgid "Describe what you want"
+msgstr "آنچه می‌خواهید را توصیف کنید"
+
+#: modules/consent-manager/components/consent-page.php:284
+msgid "Sign in"
+msgstr "ورود"
+
+#: modules/consent-manager/components/consent-page.php:278
+msgid " & "
+msgstr " و "
+
+#: modules/consent-manager/components/consent-page.php:277
+msgid "Terms"
+msgstr "شرایط"
+
+#: modules/consent-manager/components/consent-page.php:265
+msgid ": Agentic AI For WordPress."
+msgstr ": هوش مصنوعی عامل‌محور برای وردپرس."
+
+#. translators: %s: artifact ID
+#: modules/code-snippets/classes/rest-api-controller.php:848
+msgid "No snippet found for artifact: %s"
+msgstr "هیچ قطعه‌کدی برای این دارایی پیدا نشد: %s"
+
+#. Author URI of the plugin
+#: angie.php
+msgid "https://elementor.com/?utm_source=wp-plugins-angie&utm_campaign=author-uri&utm_medium=wp-dash"
+msgstr "https://elementor.com/?utm_source=wp-plugins-angie&utm_campaign=author-uri&utm_medium=wp-dash"
+
+#. translators: %s: provided type value
+#: modules/code-snippets/classes/rest-api-controller.php:560
+#: modules/code-snippets/classes/rest-api-controller.php:646
+msgid "Invalid snippet type: %s."
+msgstr "نوع قطعه‌کد نامعتبر است: %s."
+
+#: modules/code-snippets/classes/rest-api-controller.php:550
+msgid "Title is required."
+msgstr "عنوان الزامی است."
+
+#: modules/code-snippets/classes/list-table-manager.php:198
+msgid "Push to Live"
+msgstr "انتقال به محیط زنده"
+
+#: modules/code-snippets/classes/list-table-manager.php:170
+msgid "Live (synced)"
+msgstr "زنده (همگام‌شده)"
+
+#: modules/code-snippets/classes/list-table-manager.php:167
+msgid "Snippet is deployed to live and matches the latest version"
+msgstr "قطعه‌کد در محیط زنده منتشر شده و با آخرین نسخه مطابقت دارد"
+
+#: modules/code-snippets/classes/list-table-manager.php:163
+msgid "Sandbox only"
+msgstr "فقط سندباکس"
+
+#: modules/code-snippets/classes/list-table-manager.php:160
+msgid "Snippet is only deployed to sandbox/test, not to live"
+msgstr "قطعه‌کد فقط در سندباکس/آزمایشی منتشر شده است، نه در محیط زنده"
+
+#: modules/code-snippets/classes/list-table-manager.php:156
+msgid "Live (out of sync)"
+msgstr "زنده (ناهمگام)"
+
+#: modules/code-snippets/classes/list-table-manager.php:153
+msgid "Snippet is live but has unpublished changes in test"
+msgstr "قطعه‌کد در محیط زنده فعال است اما در نسخه آزمایشی تغییرات منتشرنشده دارد"
+
+#: modules/code-snippets/classes/list-table-manager.php:146
+msgid "Snippet has not been deployed to test or live yet"
+msgstr "قطعه‌کد هنوز در محیط آزمایشی یا زنده منتشر نشده است"
+
+#. translators: Post time format. See
+#. https://www.php.net/manual/datetime.format.php
+#: modules/code-snippets/classes/list-table-manager.php:121
+msgid "g:i a"
+msgstr "g:i a"
+
+#. translators: Post date format. See
+#. https://www.php.net/manual/datetime.format.php
+#: modules/code-snippets/classes/list-table-manager.php:119
+msgid "Y/m/d"
+msgstr "Y/m/d"
+
+#. translators: 1: Post date, 2: Post time.
+#: modules/code-snippets/classes/list-table-manager.php:117
+msgid "%1$s at %2$s"
+msgstr "%1$s در %2$s"
+
+#: modules/code-snippets/classes/list-table-manager.php:113
+msgid "Unpublished"
+msgstr "منتشرنشده"
+
+#: modules/code-snippets/classes/list-table-manager.php:55
+msgid "Last Modified"
+msgstr "آخرین تغییر"
+
+#: modules/code-snippets/classes/fatal-error-handler.php:131
+msgid "Fix with Angie"
+msgstr "اصلاح با Angie"
+
+#: modules/code-snippets/classes/fatal-error-handler.php:124
+msgid "Learn how to troubleshoot WordPress errors"
+msgstr "نحوه عیب‌یابی خطاهای وردپرس را بیاموزید"
+
+#: modules/code-snippets/classes/fatal-error-handler.php:122
+msgid "Your live site is not affected - you're viewing changes in Test Mode."
+msgstr "سایت زنده شما تحت تأثیر قرار نگرفته است - شما در حال مشاهده تغییرات در حالت آزمایشی هستید."
+
+#: modules/code-snippets/classes/fatal-error-handler.php:121
+msgid "A change made by Angie caused an error in this preview."
+msgstr "تغییری که توسط Angie ایجاد شده، در این پیش‌نمایش باعث بروز خطا شده است."
+
+#: modules/code-snippets/classes/fatal-error-handler.php:120
+msgid "Something went wrong while working on your site"
+msgstr "هنگام کار روی سایت شما مشکلی پیش آمد"
+
+#: modules/code-snippets/classes/deployment-meta-box.php:154
+#: modules/code-snippets/classes/list-table-manager.php:198
+msgid "Push to Test"
+msgstr "انتقال به آزمایشی"
+
+#: modules/code-snippets/classes/deployment-meta-box.php:83
+msgid "Inactive"
+msgstr "غیرفعال"
+
+#: modules/code-snippets/classes/deployment-meta-box.php:83
+#: modules/consent-manager/components/consent-page.php:421
+msgid "Active"
+msgstr "فعال"
+
+#: modules/code-snippets/classes/taxonomy-manager.php:64
+msgid "Visual App"
+msgstr "اپلیکیشن بصری"
+
+#: modules/code-snippets/classes/taxonomy-manager.php:63
+msgid "Form"
+msgstr "فرم"
+
+#: modules/code-snippets/classes/taxonomy-manager.php:62
+msgid "Popup"
+msgstr "پاپ‌آپ"
+
+#: modules/code-snippets/classes/taxonomy-manager.php:61
+msgid "Gutenberg Block"
+msgstr "بلوک گوتنبرگ"
+
+#: modules/code-snippets/classes/taxonomy-manager.php:60
+msgid "Elementor Widget"
+msgstr "ویجت المنتور"
+
+#: modules/code-snippets/classes/taxonomy-manager.php:59
+msgid "Code Snippet"
+msgstr "قطعه‌کد"
+
+#: modules/code-snippets/classes/taxonomy-manager.php:27
+msgid "New Snippet Type Name"
+msgstr "نام نوع جدید قطعه‌کد"
+
+#: modules/code-snippets/classes/taxonomy-manager.php:26
+msgid "Add New Snippet Type"
+msgstr "افزودن نوع جدید قطعه‌کد"
+
+#: modules/code-snippets/classes/taxonomy-manager.php:25
+msgid "Update Snippet Type"
+msgstr "به‌روزرسانی نوع قطعه‌کد"
+
+#: modules/code-snippets/classes/taxonomy-manager.php:24
+msgid "Edit Snippet Type"
+msgstr "ویرایش نوع قطعه‌کد"
+
+#: modules/code-snippets/classes/taxonomy-manager.php:23
+msgid "All Snippet Types"
+msgstr "همه انواع قطعه‌کد"
+
+#: modules/code-snippets/classes/taxonomy-manager.php:22
+msgid "Search Snippet Types"
+msgstr "جستجوی انواع قطعه‌کد"
+
+#: modules/code-snippets/classes/taxonomy-manager.php:21
+msgid "Snippet Type"
+msgstr "نوع قطعه‌کد"
+
+#: modules/code-snippets/classes/taxonomy-manager.php:20
+#: modules/code-snippets/classes/taxonomy-manager.php:28
+msgid "Snippet Types"
+msgstr "انواع قطعه‌کد"
+
+#. translators: %s: error message
+#: modules/code-snippets/classes/snippet-validator.php:213
+msgid "Snippet execution error: %s"
+msgstr "خطا در اجرای قطعه‌کد: %s"
+
+#: modules/code-snippets/classes/snippet-validator.php:145
+msgid "main.php file is required."
+msgstr "فایل `main.php` الزامی است."
+
+#: modules/code-snippets/classes/snippet-validator.php:127
+msgid "Failed to create temporary directory."
+msgstr "ایجاد پوشه موقت ناموفق بود."
+
+#. translators: %s: error message
+#: modules/code-snippets/classes/snippet-validator.php:112
+msgid "Snippet validation failed: %s"
+msgstr "اعتبارسنجی قطعه‌کد ناموفق بود: %s"
+
+#. translators: %s: error message
+#: modules/code-snippets/classes/snippet-validator.php:87
+msgid "Snippet validation request failed: %s"
+msgstr "درخواست اعتبارسنجی قطعه‌کد ناموفق بود: %s"
+
+#: modules/code-snippets/classes/snippet-validator.php:38
+msgid "Duplicate filenames are not allowed."
+msgstr "نام فایل‌های تکراری مجاز نیستند."
+
+#: modules/code-snippets/classes/abilities-registrar.php:232
+#: modules/code-snippets/classes/rest-api-controller.php:1009
+msgid "Snippet validation passed."
+msgstr "اعتبارسنجی قطعه‌کد با موفقیت انجام شد."
+
+#: modules/code-snippets/classes/rest-api-controller.php:454
+msgid "Failed to create test mode session. User must be logged in."
+msgstr "ایجاد نشست حالت آزمایشی ناموفق بود. کاربر باید وارد شده باشد."
+
+#: modules/code-snippets/classes/rest-api-controller.php:896
+msgid "File name cannot be empty or contains invalid characters."
+msgstr "نام فایل نمی‌تواند خالی باشد یا شامل نویسه‌های نامعتبر باشد."
+
+#: modules/code-snippets/classes/list-table-manager.php:317
+msgid "No files to deploy"
+msgstr "هیچ فایلی برای انتشار وجود ندارد"
+
+#: modules/code-snippets/classes/list-table-manager.php:313
+msgid "Successfully published to test"
+msgstr "با موفقیت در محیط آزمایشی منتشر شد"
+
+#: modules/code-snippets/classes/list-table-manager.php:283
+msgid "Status updated successfully"
+msgstr "وضعیت با موفقیت به‌روزرسانی شد"
+
+#: modules/code-snippets/classes/list-table-manager.php:263
+#: modules/code-snippets/classes/list-table-manager.php:302
+msgid "Invalid snippet"
+msgstr "قطعه‌کد نامعتبر است"
+
+#: modules/code-snippets/classes/list-table-manager.php:258
+#: modules/code-snippets/classes/list-table-manager.php:297
+msgid "Invalid post ID"
+msgstr "شناسه نوشته نامعتبر است"
+
+#: modules/code-snippets/classes/list-table-manager.php:253
+#: modules/code-snippets/classes/list-table-manager.php:292
+msgid "Insufficient permissions"
+msgstr "مجوزهای کافی وجود ندارد"
+
+#: modules/code-snippets/classes/list-table-manager.php:310
+msgid "Successfully pushed to production"
+msgstr "با موفقیت به محیط نهایی منتقل شد"
+
+#: modules/code-snippets/classes/list-table-manager.php:52
+msgid "Environment"
+msgstr "محیط"
+
+#: modules/code-snippets/classes/fatal-error-handler.php:128
+msgid "Exit Test Mode"
+msgstr "خروج از حالت آزمایشی"
+
+#: modules/code-snippets/classes/deployment-meta-box.php:214
+msgid "Invalid environment."
+msgstr "محیط نامعتبر است."
+
+#: modules/code-snippets/classes/deployment-meta-box.php:201
+msgid "Invalid request."
+msgstr "درخواست نامعتبر است."
+
+#: modules/code-snippets/classes/list-table-manager.php:149
+msgid "Not Deployed"
+msgstr "منتشر نشده"
+
+#: modules/code-snippets/classes/deployment-meta-box.php:141
+msgid "Delete Work"
+msgstr "حذف محیط کاری"
+
+#: modules/code-snippets/classes/deployment-meta-box.php:141
+msgid "Are you sure you want to delete the Work environment?"
+msgstr "آیا مطمئن هستید که می‌خواهید محیط کاری را حذف کنید؟"
+
+#: modules/code-snippets/classes/deployment-meta-box.php:121
+msgid "Delete Live"
+msgstr "حذف محیط زنده"
+
+#: modules/code-snippets/classes/deployment-meta-box.php:121
+msgid "Are you sure you want to delete the Live environment?"
+msgstr "آیا مطمئن هستید که می‌خواهید محیط زنده را حذف کنید؟"
+
+#: modules/page-templates/module.php:79
+msgid "Angie Blank template for Gutenberg"
+msgstr "قالب خالی Angie برای گوتنبرگ"
+
+#: modules/consent-manager/components/consent-page.php:345
+msgid "Deactivate Angie on this website"
+msgstr "غیرفعال‌سازی Angie در این وب‌سایت"
+
+#: modules/consent-manager/components/consent-page.php:343
+msgid "Please note that this action will revoke the permission for all users to use Angie on this website."
+msgstr "لطفاً توجه داشته باشید که این اقدام، مجوز استفاده از Angie در این وب‌سایت را برای همه کاربران لغو می‌کند."
+
+#: modules/consent-manager/components/consent-page.php:342
+msgid "Want to revoke your approval for any reason?"
+msgstr "آیا می‌خواهید به هر دلیلی تأیید خود را لغو کنید؟"
+
+#: modules/consent-manager/components/consent-page.php:339
+msgid "You have approved the loading of external scripts required for Angie functionality."
+msgstr "شما بارگذاری اسکریپت‌های خارجی موردنیاز برای عملکرد Angie را تأیید کرده‌اید."
+
+#: modules/code-snippets/classes/rest-api-controller.php:832
+msgid "Snippet published to production successfully."
+msgstr "قطعه‌کد با موفقیت در محیط نهایی منتشر شد."
+
+#: modules/code-snippets/classes/rest-api-controller.php:819
+msgid "Snippet has no files to publish."
+msgstr "قطعه‌کد هیچ فایلی برای انتشار ندارد."
+
+#: modules/code-snippets/classes/rest-api-controller.php:470
+msgid "Test mode disabled."
+msgstr "حالت آزمایشی غیرفعال شد."
+
+#: modules/code-snippets/classes/rest-api-controller.php:461
+msgid "Test mode enabled."
+msgstr "حالت آزمایشی فعال شد."
+
+#: modules/code-snippets/classes/rest-api-controller.php:808
+msgid "Snippet deleted successfully."
+msgstr "قطعه‌کد با موفقیت حذف شد."
+
+#: modules/code-snippets/classes/rest-api-controller.php:799
+msgid "Failed to delete snippet."
+msgstr "حذف قطعه‌کد ناموفق بود."
+
+#: modules/code-snippets/classes/rest-api-controller.php:671
+#: modules/code-snippets/classes/rest-api-controller.php:754
+msgid "Snippet files updated successfully."
+msgstr "فایل‌های قطعه‌کد با موفقیت به‌روزرسانی شدند."
+
+#: modules/code-snippets/classes/rest-api-controller.php:636
+#: modules/code-snippets/classes/rest-api-controller.php:730
+msgid "Snippet must have a main.php file."
+msgstr "قطعه‌کد باید دارای فایل `main.php` باشد."
+
+#: modules/code-snippets/classes/rest-api-controller.php:587
+msgid "Failed to create snippet."
+msgstr "ایجاد قطعه‌کد ناموفق بود."
+
+#. translators: %s: filename
+#: modules/code-snippets/classes/rest-api-controller.php:920
+msgid "File too large: %s. Maximum size is 100KB."
+msgstr "فایل بیش از حد بزرگ است: %s. حداکثر اندازه ۱۰۰ کیلوبایت است."
+
+#. translators: %s: filename
+#: modules/code-snippets/classes/rest-api-controller.php:908
+msgid "Invalid file type for: %s. Only PHP, CSS, and JS files are allowed."
+msgstr "نوع فایل برای %s نامعتبر است. فقط فایل‌های PHP، CSS و JS مجاز هستند."
+
+#: modules/code-snippets/classes/rest-api-controller.php:885
+#: modules/code-snippets/classes/rest-api-controller.php:963
+msgid "Each file must have \"name\" and \"content\" properties."
+msgstr "هر فایل باید دارای ویژگی‌های \"name\" و \"content\" باشد."
+
+#. translators: %d: maximum number of files
+#: modules/code-snippets/classes/rest-api-controller.php:872
+msgid "Cannot process more than %d files per request."
+msgstr "بیش از %d فایل در هر درخواست قابل پردازش نیست."
+
+#: modules/code-snippets/classes/rest-api-controller.php:862
+#: modules/code-snippets/classes/rest-api-controller.php:952
+msgid "Files parameter must be a non-empty array."
+msgstr "پارامتر فایل‌ها باید یک آرایه غیرخالی باشد."
+
+#: modules/code-snippets/classes/rest-api-controller.php:414
+msgid "File not found in snippet."
+msgstr "فایل در قطعه‌کد یافت نشد."
+
+#: modules/code-snippets/classes/rest-api-controller.php:370
+#: modules/code-snippets/classes/rest-api-controller.php:404
+#: modules/code-snippets/classes/rest-api-controller.php:438
+#: modules/code-snippets/classes/rest-api-controller.php:482
+#: modules/code-snippets/classes/rest-api-controller.php:496
+#: modules/code-snippets/classes/rest-api-controller.php:617
+msgid "Snippet not found."
+msgstr "قطعه‌کد یافت نشد."
+
+#: modules/code-snippets/classes/post-type-manager.php:36
+msgid "Uploaded to this snippet"
+msgstr "بارگذاری‌شده در این قطعه‌کد"
+
+#: modules/code-snippets/classes/post-type-manager.php:35
+msgid "Insert into snippet"
+msgstr "درج در قطعه‌کد"
+
+#: modules/code-snippets/classes/post-type-manager.php:34
+msgid "Snippet Attributes"
+msgstr "ویژگی‌های قطعه‌کد"
+
+#: modules/code-snippets/classes/post-type-manager.php:31
+msgid "No snippets found in Trash"
+msgstr "هیچ قطعه‌کدی در زباله‌دان یافت نشد"
+
+#: modules/code-snippets/classes/post-type-manager.php:30
+msgid "No snippets found"
+msgstr "هیچ قطعه‌کدی یافت نشد"
+
+#: modules/code-snippets/classes/post-type-manager.php:27
+msgid "View Angie Snippet"
+msgstr "نمایش قطعه‌کد Angie"
+
+#: modules/code-snippets/classes/post-type-manager.php:26
+msgid "New Angie Snippet"
+msgstr "قطعه‌کد جدید Angie"
+
+#: modules/code-snippets/classes/post-type-manager.php:25
+msgid "Edit Angie Snippet"
+msgstr "ویرایش قطعه‌کد Angie"
+
+#: modules/code-snippets/classes/post-type-manager.php:24
+msgid "Add New Angie Snippet"
+msgstr "افزودن قطعه‌کد جدید Angie"
+
+#: modules/code-snippets/classes/post-type-manager.php:23
+msgid "Add New"
+msgstr "افزودن جدید"
+
+#: modules/code-snippets/classes/post-type-manager.php:22
+#: modules/code-snippets/classes/post-type-manager.php:38
+msgid "Angie Snippet"
+msgstr "قطعه‌کد Angie"
+
+#. translators: %s: function name
+#. translators: %s: forbidden function name
+#: modules/code-snippets/classes/rest-api-controller.php:979
+#: modules/code-snippets/classes/snippet-validator.php:25
+msgid "Forbidden function detected: %s"
+msgstr "تابع غیرمجاز شناسایی شد: %s"
+
+#: modules/code-snippets/classes/files-meta-box.php:75
+msgid "Add file"
+msgstr "افزودن فایل"
+
+#: modules/code-snippets/classes/files-meta-box.php:70
+msgid "Remove"
+msgstr "حذف"
+
+#: modules/code-snippets/classes/files-meta-box.php:68
+msgid "File content…"
+msgstr "محتوای فایل…"
+
+#: modules/code-snippets/classes/files-meta-box.php:67
+msgid "e.g. main.php"
+msgstr "مثلاً main.php"
+
+#: modules/code-snippets/classes/files-meta-box.php:44
+#: modules/code-snippets/classes/list-table-manager.php:54
+msgid "Actions"
+msgstr "اقدامات"
+
+#: modules/code-snippets/classes/files-meta-box.php:43
+msgid "Content"
+msgstr "محتوا"
+
+#: modules/code-snippets/classes/files-meta-box.php:42
+msgid "Filename"
+msgstr "نام فایل"
+
+#: modules/code-snippets/classes/files-meta-box.php:39
+msgid "Add one or more files to this snippet. Each file has a filename and its content."
+msgstr "یک یا چند فایل به این قطعه‌کد اضافه کنید. هر فایل دارای نام فایل و محتوای مخصوص به خود است."
+
+#: modules/code-snippets/classes/files-meta-box.php:21
+msgid "Snippet Files"
+msgstr "فایل‌های قطعه‌کد"
+
+#: modules/code-snippets/classes/deployment-meta-box.php:154
+msgid "Push to Production"
+msgstr "انتقال به محیط نهایی"
+
+#: modules/code-snippets/classes/deployment-meta-box.php:147
+msgid "Sync Status:"
+msgstr "وضعیت همگام‌سازی:"
+
+#: modules/code-snippets/classes/deployment-meta-box.php:143
+msgid "Not saved yet"
+msgstr "هنوز ذخیره نشده"
+
+#: modules/code-snippets/classes/deployment-meta-box.php:127
+msgid "Current Work Version:"
+msgstr "نسخه فعلی محیط کاری:"
+
+#: modules/code-snippets/classes/deployment-meta-box.php:123
+msgid "Not deployed yet"
+msgstr "هنوز منتشر نشده"
+
+#: modules/code-snippets/classes/deployment-meta-box.php:107
+msgid "Current Live Version:"
+msgstr "نسخه فعلی محیط زنده:"
+
+#: modules/code-snippets/classes/deployment-meta-box.php:90
+msgid "Environment & Deployment"
+msgstr "محیط و انتشار"
+
+#: modules/angie-settings/components/preferences.php:77
+msgid "Display Angie"
+msgstr "نمایش Angie"
+
+#: modules/angie-app/components/angie-app.php:72
+#: modules/angie-app/components/angie-app.php:73
+msgid "Home"
+msgstr "خانه"
+
+#: modules/code-snippets/classes/deployment-meta-box.php:209
+#: modules/consent-manager/components/consent-notice.php:62
+msgid "You do not have permission to perform this action."
+msgstr "شما مجوز انجام این عمل را ندارید."
+
+#: modules/theme-manager/components/theme-installer.php:66
+msgid "Theme is already installed."
+msgstr "پوسته از پیش نصب شده است."
+
+#: modules/theme-manager/components/theme-installer.php:117
+msgid "Theme installation failed."
+msgstr "نصب پوسته ناموفق بود."
+
+#: modules/theme-manager/components/theme-installer.php:129
+msgid "Theme installed successfully."
+msgstr "پوسته با موفقیت نصب شد."
+
+#: modules/theme-manager/components/theme-updater.php:73
+msgid "No themes specified for update."
+msgstr "هیچ پوسته‌ای برای به‌روزرسانی مشخص نشده است."
+
+#: modules/theme-manager/components/theme-updater.php:109
+msgid "Theme update failed."
+msgstr "بروزرسانی پوسته ناموفق شد."
+
+#: modules/theme-manager/components/theme-deleter.php:103
+msgid "Theme deleted successfully."
+msgstr "پوسته با موفقیت حذف شد."
+
+#: modules/theme-manager/components/theme-deleter.php:81
+msgid "Cannot delete the default theme."
+msgstr "نمیتوان پوسته پیش‌فرض را حذف کرد."
+
+#: modules/theme-manager/components/theme-deleter.php:73
+msgid "Cannot delete the active theme."
+msgstr "نمیتوان پوسته فعال را حذف کرد."
+
+#: modules/theme-manager/components/theme-activator.php:143
+msgid "Theme deactivated successfully. Switched to default theme."
+msgstr "پوسته با موفقیت غیرفعال شد. به پوسته پیش‌فرض تغییر یافت."
+
+#: modules/theme-manager/components/theme-activator.php:133
+msgid "Theme deactivation failed."
+msgstr "غیرفعال‌سازی پوسته ناموفق بود."
+
+#. Author of the plugin
+#: angie.php
+msgid "Elementor.com"
+msgstr "Elementor.com"
+
+#: modules/angie-settings/components/preferences.php:68
+#: modules/code-snippets/classes/list-table-manager.php:50
+msgid "Status"
+msgstr "وضعیت"
+
+#: modules/angie-settings/components/settings.php:205
+msgid "Setting updated successfully."
+msgstr "تنظیمات با موفقیت به‌روز شد."
+
+#: modules/consent-manager/components/consent-page.php:39
+msgid "Settings"
+msgstr "تنظیمات"
+
+#: modules/consent-manager/components/consent-page.php:334
+msgid "Approved"
+msgstr "تایید شده"
+
+#: modules/consent-manager/components/consent-page.php:336
+msgid "Not Approved"
+msgstr "تایید نشده"
+
+#: modules/code-snippets/classes/deployment-meta-box.php:74
+#: modules/consent-manager/components/consent-page.php:332
+msgid "Status:"
+msgstr "وضعیت:"
+
+#: modules/consent-manager/components/consent-page.php:279
+msgid "Privacy Policy"
+msgstr "سیاست حریم خصوصی"
+
+#: modules/consent-manager/components/consent-page.php:351
+msgid "Website Information"
+msgstr "اطلاعات وب‌سایت"
+
+#: modules/theme-manager/components/theme-activator.php:78
+#: modules/theme-manager/components/theme-deleter.php:65
+msgid "Theme not found."
+msgstr "پوسته یافت نشد."
+
+#: modules/theme-manager/components/theme-activator.php:86
+msgid "Theme is already active."
+msgstr "پوسته از پیش فعال شده است."
+
+#: modules/theme-manager/components/theme-activator.php:96
+msgid "Theme activation failed."
+msgstr "فعال‌سازی پوسته ناموفق بود."
+
+#: modules/theme-manager/components/theme-activator.php:106
+msgid "Theme activated successfully."
+msgstr "پوسته با موفقیت فعال شد."
+
+#: modules/plugin-manager/components/plugin.php:90
+msgid "Plugin update failed."
+msgstr "به‌روزرسانی افزونه ناموفق بود."
+
+#: modules/plugin-manager/components/plugin.php:54
+msgid "No plugins specified for update."
+msgstr "هیچ افزونه‌ای برای به‌روزرسانی مشخص نشده است."
+
+#: modules/plugin-manager/components/plugin.php:114
+msgid "Update failed for an unknown reason."
+msgstr "به دلیل نامعلومی، به‌روزرسانی انجام نشد."
+
+#: modules/code-snippets/classes/deployment-meta-box.php:205
+#: modules/consent-manager/components/consent-page.php:199
+msgid "Security check failed."
+msgstr "بررسی امنیتی ناموفق بود."
+
+#: modules/consent-manager/components/consent-notice.php:46
+msgid "No, I deny"
+msgstr "نه، رد می‌کنم"
+
+#: modules/consent-manager/components/consent-notice.php:43
+msgid "Yes, I approve"
+msgstr "بله، تایید می‌کنم"
+
+#: modules/consent-manager/components/consent-notice.php:39
+msgid "Do you allow loading external scripts?"
+msgstr "آیا اجازه بارگذاری اسکریپت‌های بیرونی را می‌دهید؟"
+
+#: modules/angie-settings/components/wp-options.php:343
+msgid "Some options failed to update."
+msgstr "به‌روزرسانی برخی از گزینه‌ها ناموفق بود."
+
+#: modules/angie-settings/components/wp-options.php:342
+msgid "All WordPress options updated successfully."
+msgstr "همه گزینه‌های وردپرس با موفقیت به‌روزرسانی شدند."
+
+#. translators: %s is the option name
+#: modules/angie-settings/components/wp-options.php:331
+msgid "Failed to update option \"%s\"."
+msgstr "به‌روزرسانی گزینه «%s» ناموفق بود."
+
+#. translators: %s is the option name
+#: modules/angie-settings/components/wp-options.php:311
+msgid "Option \"%s\" is not allowed to be updated."
+msgstr "گزینه «%s» مجاز به به‌روزرسانی نیست."
+
+#: modules/angie-settings/components/wp-options.php:275
+msgid "WordPress settings retrieved successfully."
+msgstr "تنظیمات وردپرس با موفقیت بازیابی شد."
+
+#: modules/angie-settings/components/wp-options.php:215
+msgid "Sorry, the file system is locked."
+msgstr "متاسفم، سیستم فایل قفل شده است."
+
+#: modules/angie-settings/components/wp-options.php:225
+msgid "Sorry, I can't download the language file."
+msgstr "متاسفم، من نمی‌توانم فایل زبان رو دریافت کنم."
+
+#: modules/angie-settings/components/wp-options.php:203
+msgid "Sorry, you are not allowed to install languages."
+msgstr "متاسفم، شما مجاز به نصب زبان‌ها نیستید."
+
+#: modules/angie-settings/components/settings.php:195
+msgid "Failed to update setting."
+msgstr "به‌روزرسانی تنظیمات ناموفق بود."
+
+#: modules/consent-manager/components/consent-page.php:38
+#: modules/consent-manager/components/consent-page.php:328
+msgid "Angie Settings"
+msgstr "تنظیمات Angie"
+
+#: modules/consent-manager/components/consent-page.php:344
+msgid "Are you sure you want to deactivate Angie?"
+msgstr "آیا مطمئن هستید که می‌خواهید Angie را غیرفعال کنید؟"
+
+#: modules/theme-manager/components/theme-activator.php:123
+msgid "Current theme is already the default theme."
+msgstr "پوسته فعلی، از قبل پوسته پیش‌فرض است."
+
+#: modules/angie-settings/components/settings.php:174
+msgid "Invalid JSON format."
+msgstr "ساختار JSON نامعتبر است."
+
+#: modules/angie-settings/components/preferences.php:62
+msgid "Angie - AI Assistant"
+msgstr "Angie - دستیار هوش مصنوعی"
+
+#. Plugin Name of the plugin
+#: angie.php modules/angie-app/components/angie-app.php:47
+#: modules/angie-app/components/angie-app.php:48
+#: modules/consent-manager/components/consent-notice.php:36
+#: modules/consent-manager/components/consent-page.php:265
+#: modules/wp-abilities/classes/mcp-server-registrar.php:51
+msgid "Angie"
+msgstr "Angie"
+
+#. Description of the plugin
+#: angie.php
+msgid "Agentic AI for WordPress"
+msgstr "هوش مصنوعی عامل برای وردپرس"
+
+#: classes/module-base.php:106 classes/module-base.php:116
+msgid "Something went wrong."
+msgstr "مشکلی پیش آمد."
+
+#: modules/consent-manager/components/consent-page.php:290
+msgid "Ask Angie AI Assistant"
+msgstr "از دستیار هوش مصنوعی Angie بپرسید"
+
+#: modules/angie-app/components/angie-app.php:252
+msgid "Completing authentication..."
+msgstr "در حال تکمیل تایید هویت..."
+
+#: modules/angie-app/components/angie-app.php:266
+msgid "To use the Angie App, you need to approve loading external scripts."
+msgstr "برای استفاده از نرم‌افزار Angie، باید بارگذاری اسکریپت‌های خارجی را تأیید کنید."
+
+#: modules/angie-app/components/angie-app.php:265
+msgid "External Scripts Consent Required"
+msgstr "موافقت با اسکریپت‌های بیرونی ضروری است"
+
+#: modules/angie-app/components/angie-app.php:269
+msgid "Get Started with Angie"
+msgstr "با Angie شروع کنید"
+
+#: modules/angie-settings/components/settings.php:162
+msgid "Missing value parameter."
+msgstr "فاقد پارامتر مقدار."
+
+#: modules/consent-manager/components/consent-page.php:355
+msgid "Website Unique ID:"
+msgstr "شناسه یکتای وب‌سایت:"
+
+#: modules/consent-manager/components/consent-page.php:360
+msgid "This is your website's unique identifier used by Angie services."
+msgstr "این شناسه یکتای وب‌سایت شما است که توسط خدمات Angie استفاده می‌شود."
+
+#: modules/angie-settings/components/page-templates.php:92
+msgid "Failed to retrieve page templates."
+msgstr "بازیابی قالب‌های برگه ناموفق بود."
+
+#: modules/angie-settings/components/wp-options.php:299
+msgid "Options parameter must be a non-empty object/array."
+msgstr "پارامتر گزینه‌ها باید یک شیء/آرایه غیر خالی باشد."
+
+#: modules/consent-manager/components/consent-page.php:276
+msgid "I agree to the "
+msgstr "موافق هستم با "
+
+#: modules/angie-settings/components/settings.php:184
+msgid "Failed to encode value to JSON."
+msgstr "کد کردن مقدار به JSON ناموفق بود."
+
+#: modules/angie-app/components/angie-app.php:254
+msgid "Redirecting to sign in..."
+msgstr "در حال هدایت به ورود..."
+
+#: modules/consent-manager/components/consent-page.php:331
+msgid "External Script Loading"
+msgstr "بارگذاری اسکریپت‌ بیرونی"

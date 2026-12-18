@@ -2670,6 +2670,9 @@
     }
   ],
   "page_settings": {
-    "hide_title": "yes"
-  }
+    "hide_title": true
+  },
+  "title": "TripMate - Landing Page",
+  "type": "page",
+  "version": "0.4"
 }

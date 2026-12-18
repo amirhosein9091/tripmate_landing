@@ -1,0 +1,2677 @@
+{
+  "title": "TripMate - Landing Page",
+  "type": "page",
+  "version": "0.4",
+  "page_settings": {
+    "hide_title": true
+  },
+  "content": [
+    {
+      "id": "tmhero26",
+      "elType": "container",
+      "isInner": false,
+      "elements": [
+        {
+          "id": "tmeyebrow26",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "isInner": false,
+          "settings": {
+            "editor": "<p><strong>TRIPMATE&nbsp; / &nbsp; سفر، باهم بهتره</strong></p>",
+            "align": "right",
+            "text_color": "#9BE8D9",
+            "typography_typography": "custom",
+            "typography_font_family": "Vazirmatn",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 12,
+              "sizes": []
+            },
+            "typography_line_height": {
+              "unit": "em",
+              "size": 2,
+              "sizes": []
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "tmhero-title26",
+          "elType": "widget",
+          "widgetType": "heading",
+          "isInner": false,
+          "settings": {
+            "title": "همه‌ی سفر، <span style=\"color:#70E0CB\">یک‌جا</span>؛ از ایده تا خاطره",
+            "header_size": "h1",
+            "align": "right",
+            "title_color": "#FFFFFF",
+            "typography_typography": "custom",
+            "typography_font_family": "Vazirmatn",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 46,
+              "sizes": []
+            },
+            "typography_font_weight": "700",
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.45,
+              "sizes": []
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "tmhero-desc26",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "isInner": false,
+          "settings": {
+            "editor": "<p>با دوستانت سفر بساز، برنامه‌ها را هماهنگ کن و جزئیات مسیر را کنار هم نگه دار. TripMate کمک می‌کند به‌جای گم‌شدن بین پیام‌ها، از خود سفر لذت ببری.</p>",
+            "align": "right",
+            "text_color": "#E0EDF1",
+            "typography_typography": "custom",
+            "typography_font_family": "Vazirmatn",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 17,
+              "sizes": []
+            },
+            "typography_line_height": {
+              "unit": "em",
+              "size": 2,
+              "sizes": []
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "tmhero-cta26",
+          "elType": "widget",
+          "widgetType": "button",
+          "isInner": false,
+          "settings": {
+            "text": "سفر بعدی‌ات را بساز",
+            "link": {
+              "url": "#start",
+              "is_external": "",
+              "nofollow": ""
+            },
+            "align": "right",
+            "size": "lg",
+            "button_text_color": "#FFFFFF",
+            "background_color": "#12A895",
+            "border_radius": {
+              "unit": "px",
+              "top": "12",
+              "right": "12",
+              "bottom": "12",
+              "left": "12",
+              "isLinked": true
+            },
+            "typography_typography": "custom",
+            "typography_font_family": "Vazirmatn",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 15,
+              "sizes": []
+            },
+            "typography_font_weight": "700",
+            "text_padding": {
+              "unit": "px",
+              "top": "16",
+              "right": "26",
+              "bottom": "16",
+              "left": "26",
+              "isLinked": false
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "tmhero-note26",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "isInner": false,
+          "settings": {
+            "editor": "<p>برنامه‌ریزی گروهی • مدیریت دعوت‌ها • همراهی در تمام مسیر</p>",
+            "align": "right",
+            "text_color": "#B7D0D5",
+            "typography_typography": "custom",
+            "typography_font_family": "Vazirmatn",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 12,
+              "sizes": []
+            },
+            "typography_line_height": {
+              "unit": "em",
+              "size": 2,
+              "sizes": []
+            }
+          },
+          "elements": []
+        }
+      ],
+      "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "flex_gap": {
+          "unit": "px",
+          "size": 20,
+          "sizes": []
+        },
+        "padding": {
+          "unit": "px",
+          "top": "100",
+          "right": "8%",
+          "bottom": "100",
+          "left": "8%",
+          "isLinked": false
+        },
+        "background_background": "gradient",
+        "background_color": "#102B3B",
+        "background_color_b": "#176C6A",
+        "background_gradient_type": "linear",
+        "background_gradient_angle": {
+          "unit": "deg",
+          "size": 120,
+          "sizes": []
+        },
+        "border_radius": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "32",
+          "left": "32",
+          "isLinked": false
+        },
+        "margin": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "28",
+          "left": "0",
+          "isLinked": false
+        }
+      }
+    },
+    {
+      "id": "tmproof26",
+      "elType": "container",
+      "isInner": false,
+      "elements": [
+        {
+          "id": "tmproof-title26",
+          "elType": "widget",
+          "widgetType": "heading",
+          "isInner": false,
+          "settings": {
+            "title": "سفر گروهی، بدون آشفتگی",
+            "header_size": "h2",
+            "align": "right",
+            "title_color": "#102B3B",
+            "typography_typography": "custom",
+            "typography_font_family": "Vazirmatn",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 28,
+              "sizes": []
+            },
+            "typography_font_weight": "700",
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.45,
+              "sizes": []
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "tmproof-desc26",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "isInner": false,
+          "settings": {
+            "editor": "<p>وقتی همه‌چیز در یک فضای مشترک باشد، تصمیم‌گیری ساده‌تر و هماهنگی سریع‌تر می‌شود.</p>",
+            "align": "right",
+            "text_color": "#637480",
+            "typography_typography": "custom",
+            "typography_font_family": "Vazirmatn",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 15,
+              "sizes": []
+            },
+            "typography_line_height": {
+              "unit": "em",
+              "size": 2,
+              "sizes": []
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "tmproof-cards26",
+          "elType": "container",
+          "isInner": false,
+          "elements": [
+            {
+              "id": "tmp1",
+              "elType": "container",
+              "isInner": false,
+              "elements": [
+                {
+                  "id": "tmp1a",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "01 / برنامه‌ریزی",
+                    "header_size": "h4",
+                    "align": "right",
+                    "title_color": "#0E9D8B",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Vazirmatn",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 13,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "700",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.45,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "tmp1b",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "هم‌فکری آسان‌تر",
+                    "header_size": "h3",
+                    "align": "right",
+                    "title_color": "#102B3B",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Vazirmatn",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 20,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "700",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.45,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "tmp1c",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p>ایده‌ها و جزئیات سفر را در یک فضای مشترک جمع کنید.</p>",
+                    "align": "right",
+                    "text_color": "#61717D",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Vazirmatn",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 2,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ],
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 16,
+                  "sizes": []
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "26",
+                  "right": "24",
+                  "bottom": "26",
+                  "left": "24",
+                  "isLinked": false
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_color": "#E4ECEB",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_radius": {
+                  "unit": "px",
+                  "top": "20",
+                  "right": "20",
+                  "bottom": "20",
+                  "left": "20",
+                  "isLinked": true
+                },
+                "box_shadow_box_shadow_type": "yes",
+                "box_shadow_box_shadow": {
+                  "horizontal": 0,
+                  "vertical": 10,
+                  "blur": 28,
+                  "spread": 0,
+                  "color": "rgba(16,43,59,0.07)"
+                }
+              }
+            },
+            {
+              "id": "tmp2",
+              "elType": "container",
+              "isInner": false,
+              "elements": [
+                {
+                  "id": "tmp2a",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "02 / هماهنگی",
+                    "header_size": "h4",
+                    "align": "right",
+                    "title_color": "#0E9D8B",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Vazirmatn",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 13,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "700",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.45,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "tmp2b",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "همه در جریان‌اند",
+                    "header_size": "h3",
+                    "align": "right",
+                    "title_color": "#102B3B",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Vazirmatn",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 20,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "700",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.45,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "tmp2c",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p>اعضا و دعوت‌نامه‌ها را مدیریت کنید و تغییرات را از دست ندهید.</p>",
+                    "align": "right",
+                    "text_color": "#61717D",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Vazirmatn",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 2,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ],
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 16,
+                  "sizes": []
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "26",
+                  "right": "24",
+                  "bottom": "26",
+                  "left": "24",
+                  "isLinked": false
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_color": "#E4ECEB",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_radius": {
+                  "unit": "px",
+                  "top": "20",
+                  "right": "20",
+                  "bottom": "20",
+                  "left": "20",
+                  "isLinked": true
+                },
+                "box_shadow_box_shadow_type": "yes",
+                "box_shadow_box_shadow": {
+                  "horizontal": 0,
+                  "vertical": 10,
+                  "blur": 28,
+                  "spread": 0,
+                  "color": "rgba(16,43,59,0.07)"
+                }
+              }
+            },
+            {
+              "id": "tmp3",
+              "elType": "container",
+              "isInner": false,
+              "elements": [
+                {
+                  "id": "tmp3a",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "03 / نظم سفر",
+                    "header_size": "h4",
+                    "align": "right",
+                    "title_color": "#0E9D8B",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Vazirmatn",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 13,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "700",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.45,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "tmp3b",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "جزئیات یک‌جا",
+                    "header_size": "h3",
+                    "align": "right",
+                    "title_color": "#102B3B",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Vazirmatn",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 20,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "700",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.45,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "tmp3c",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p>اطلاعات مهم سفر را مرتب نگه دارید تا چیزی جا نماند.</p>",
+                    "align": "right",
+                    "text_color": "#61717D",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Vazirmatn",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 2,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ],
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 16,
+                  "sizes": []
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "26",
+                  "right": "24",
+                  "bottom": "26",
+                  "left": "24",
+                  "isLinked": false
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_color": "#E4ECEB",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_radius": {
+                  "unit": "px",
+                  "top": "20",
+                  "right": "20",
+                  "bottom": "20",
+                  "left": "20",
+                  "isLinked": true
+                },
+                "box_shadow_box_shadow_type": "yes",
+                "box_shadow_box_shadow": {
+                  "horizontal": 0,
+                  "vertical": 10,
+                  "blur": 28,
+                  "spread": 0,
+                  "color": "rgba(16,43,59,0.07)"
+                }
+              }
+            }
+          ],
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "row",
+            "flex_gap": {
+              "unit": "px",
+              "size": 18,
+              "sizes": []
+            },
+            "padding": {
+              "unit": "px",
+              "top": "8",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "flex_wrap": "wrap"
+          }
+        }
+      ],
+      "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "flex_gap": {
+          "unit": "px",
+          "size": 16,
+          "sizes": []
+        },
+        "padding": {
+          "unit": "px",
+          "top": "64",
+          "right": "7%",
+          "bottom": "64",
+          "left": "7%",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#F5F9F8"
+      }
+    },
+    {
+      "id": "tmfeatures26",
+      "elType": "container",
+      "isInner": false,
+      "elements": [
+        {
+          "id": "tmfeatures-kicker26",
+          "elType": "widget",
+          "widgetType": "heading",
+          "isInner": false,
+          "settings": {
+            "title": "امکانات اصلی",
+            "header_size": "h4",
+            "align": "right",
+            "title_color": "#0E9D8B",
+            "typography_typography": "custom",
+            "typography_font_family": "Vazirmatn",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 13,
+              "sizes": []
+            },
+            "typography_font_weight": "700",
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.45,
+              "sizes": []
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "tmfeatures-title26",
+          "elType": "widget",
+          "widgetType": "heading",
+          "isInner": false,
+          "settings": {
+            "title": "ابزارهایی برای یک سفر هماهنگ‌تر",
+            "header_size": "h2",
+            "align": "right",
+            "title_color": "#102B3B",
+            "typography_typography": "custom",
+            "typography_font_family": "Vazirmatn",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 30,
+              "sizes": []
+            },
+            "typography_font_weight": "700",
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.45,
+              "sizes": []
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "tmfeatures-desc26",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "isInner": false,
+          "settings": {
+            "editor": "<p>TripMate برای مدیریت تجربه‌ی سفر گروهی طراحی شده؛ از شکل‌گیری برنامه تا همراهی اعضا.</p>",
+            "align": "right",
+            "text_color": "#61717D",
+            "typography_typography": "custom",
+            "typography_font_family": "Vazirmatn",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 15,
+              "sizes": []
+            },
+            "typography_line_height": {
+              "unit": "em",
+              "size": 2,
+              "sizes": []
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "tmfeatures-grid26",
+          "elType": "container",
+          "isInner": false,
+          "elements": [
+            {
+              "id": "tmf1",
+              "elType": "container",
+              "isInner": false,
+              "elements": [
+                {
+                  "id": "tmf1a",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "PLAN TOGETHER",
+                    "header_size": "h4",
+                    "align": "right",
+                    "title_color": "#0E9D8B",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Vazirmatn",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 13,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "700",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.45,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "tmf1b",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "ساخت و مدیریت سفر",
+                    "header_size": "h3",
+                    "align": "right",
+                    "title_color": "#102B3B",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Vazirmatn",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 20,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "700",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.45,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "tmf1c",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p>سفر جدید بسازید و اطلاعات اصلی آن را در دسترس اعضای گروه قرار دهید.</p>",
+                    "align": "right",
+                    "text_color": "#61717D",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Vazirmatn",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 2,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ],
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 16,
+                  "sizes": []
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "26",
+                  "right": "24",
+                  "bottom": "26",
+                  "left": "24",
+                  "isLinked": false
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_color": "#E4ECEB",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_radius": {
+                  "unit": "px",
+                  "top": "20",
+                  "right": "20",
+                  "bottom": "20",
+                  "left": "20",
+                  "isLinked": true
+                },
+                "box_shadow_box_shadow_type": "yes",
+                "box_shadow_box_shadow": {
+                  "horizontal": 0,
+                  "vertical": 10,
+                  "blur": 28,
+                  "spread": 0,
+                  "color": "rgba(16,43,59,0.07)"
+                }
+              }
+            },
+            {
+              "id": "tmf2",
+              "elType": "container",
+              "isInner": false,
+              "elements": [
+                {
+                  "id": "tmf2a",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "INVITATIONS",
+                    "header_size": "h4",
+                    "align": "right",
+                    "title_color": "#0E9D8B",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Vazirmatn",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 13,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "700",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.45,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "tmf2b",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "دعوت از هم‌سفرها",
+                    "header_size": "h3",
+                    "align": "right",
+                    "title_color": "#102B3B",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Vazirmatn",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 20,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "700",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.45,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "tmf2c",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p>اعضای گروه را دعوت کنید و وضعیت دعوت‌نامه‌ها را پیگیری کنید.</p>",
+                    "align": "right",
+                    "text_color": "#61717D",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Vazirmatn",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 2,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ],
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 16,
+                  "sizes": []
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "26",
+                  "right": "24",
+                  "bottom": "26",
+                  "left": "24",
+                  "isLinked": false
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_color": "#E4ECEB",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_radius": {
+                  "unit": "px",
+                  "top": "20",
+                  "right": "20",
+                  "bottom": "20",
+                  "left": "20",
+                  "isLinked": true
+                },
+                "box_shadow_box_shadow_type": "yes",
+                "box_shadow_box_shadow": {
+                  "horizontal": 0,
+                  "vertical": 10,
+                  "blur": 28,
+                  "spread": 0,
+                  "color": "rgba(16,43,59,0.07)"
+                }
+              }
+            },
+            {
+              "id": "tmf3",
+              "elType": "container",
+              "isInner": false,
+              "elements": [
+                {
+                  "id": "tmf3a",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "SHARED DETAILS",
+                    "header_size": "h4",
+                    "align": "right",
+                    "title_color": "#0E9D8B",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Vazirmatn",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 13,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "700",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.45,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "tmf3b",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "اطلاعات مشترک",
+                    "header_size": "h3",
+                    "align": "right",
+                    "title_color": "#102B3B",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Vazirmatn",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 20,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "700",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.45,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "tmf3c",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p>اطلاعات مرتبط با سفر را در یک نقطه نگه دارید تا پراکندگی کمتر شود.</p>",
+                    "align": "right",
+                    "text_color": "#61717D",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Vazirmatn",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 2,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ],
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 16,
+                  "sizes": []
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "26",
+                  "right": "24",
+                  "bottom": "26",
+                  "left": "24",
+                  "isLinked": false
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_color": "#E4ECEB",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_radius": {
+                  "unit": "px",
+                  "top": "20",
+                  "right": "20",
+                  "bottom": "20",
+                  "left": "20",
+                  "isLinked": true
+                },
+                "box_shadow_box_shadow_type": "yes",
+                "box_shadow_box_shadow": {
+                  "horizontal": 0,
+                  "vertical": 10,
+                  "blur": 28,
+                  "spread": 0,
+                  "color": "rgba(16,43,59,0.07)"
+                }
+              }
+            },
+            {
+              "id": "tmf4",
+              "elType": "container",
+              "isInner": false,
+              "elements": [
+                {
+                  "id": "tmf4a",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "CONTROL",
+                    "header_size": "h4",
+                    "align": "right",
+                    "title_color": "#0E9D8B",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Vazirmatn",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 13,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "700",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.45,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "tmf4b",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "مدیریت دسترسی",
+                    "header_size": "h3",
+                    "align": "right",
+                    "title_color": "#102B3B",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Vazirmatn",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 20,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "700",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.45,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "tmf4c",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p>اطلاعات سفر را با اعضای مرتبط به اشتراک بگذارید و تغییرات را مدیریت کنید.</p>",
+                    "align": "right",
+                    "text_color": "#61717D",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Vazirmatn",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 2,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ],
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 16,
+                  "sizes": []
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "26",
+                  "right": "24",
+                  "bottom": "26",
+                  "left": "24",
+                  "isLinked": false
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_color": "#E4ECEB",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_radius": {
+                  "unit": "px",
+                  "top": "20",
+                  "right": "20",
+                  "bottom": "20",
+                  "left": "20",
+                  "isLinked": true
+                },
+                "box_shadow_box_shadow_type": "yes",
+                "box_shadow_box_shadow": {
+                  "horizontal": 0,
+                  "vertical": 10,
+                  "blur": 28,
+                  "spread": 0,
+                  "color": "rgba(16,43,59,0.07)"
+                }
+              }
+            }
+          ],
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "row",
+            "flex_gap": {
+              "unit": "px",
+              "size": 18,
+              "sizes": []
+            },
+            "padding": {
+              "unit": "px",
+              "top": "12",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "flex_wrap": "wrap"
+          }
+        }
+      ],
+      "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "flex_gap": {
+          "unit": "px",
+          "size": 16,
+          "sizes": []
+        },
+        "padding": {
+          "unit": "px",
+          "top": "76",
+          "right": "7%",
+          "bottom": "76",
+          "left": "7%",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF"
+      }
+    },
+    {
+      "id": "tmhow26",
+      "elType": "container",
+      "isInner": false,
+      "elements": [
+        {
+          "id": "tmhow-kicker26",
+          "elType": "widget",
+          "widgetType": "heading",
+          "isInner": false,
+          "settings": {
+            "title": "شروع ساده است",
+            "header_size": "h4",
+            "align": "right",
+            "title_color": "#0E9D8B",
+            "typography_typography": "custom",
+            "typography_font_family": "Vazirmatn",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 13,
+              "sizes": []
+            },
+            "typography_font_weight": "700",
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.45,
+              "sizes": []
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "tmhow-title26",
+          "elType": "widget",
+          "widgetType": "heading",
+          "isInner": false,
+          "settings": {
+            "title": "در سه قدم، آماده‌ی حرکت شو",
+            "header_size": "h2",
+            "align": "right",
+            "title_color": "#102B3B",
+            "typography_typography": "custom",
+            "typography_font_family": "Vazirmatn",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 30,
+              "sizes": []
+            },
+            "typography_font_weight": "700",
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.45,
+              "sizes": []
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "tmhow-grid26",
+          "elType": "container",
+          "isInner": false,
+          "elements": [
+            {
+              "id": "tmstep1",
+              "elType": "container",
+              "isInner": false,
+              "elements": [
+                {
+                  "id": "tmstep1a",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "قدم اول",
+                    "header_size": "h4",
+                    "align": "right",
+                    "title_color": "#0E9D8B",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Vazirmatn",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 13,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "700",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.45,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "tmstep1b",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "سفر را ایجاد کن",
+                    "header_size": "h3",
+                    "align": "right",
+                    "title_color": "#102B3B",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Vazirmatn",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 20,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "700",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.45,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "tmstep1c",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p>عنوان، مقصد و جزئیات اولیه‌ی سفرت را ثبت کن.</p>",
+                    "align": "right",
+                    "text_color": "#61717D",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Vazirmatn",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 2,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ],
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 16,
+                  "sizes": []
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "26",
+                  "right": "24",
+                  "bottom": "26",
+                  "left": "24",
+                  "isLinked": false
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_color": "#E4ECEB",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_radius": {
+                  "unit": "px",
+                  "top": "20",
+                  "right": "20",
+                  "bottom": "20",
+                  "left": "20",
+                  "isLinked": true
+                },
+                "box_shadow_box_shadow_type": "yes",
+                "box_shadow_box_shadow": {
+                  "horizontal": 0,
+                  "vertical": 10,
+                  "blur": 28,
+                  "spread": 0,
+                  "color": "rgba(16,43,59,0.07)"
+                }
+              }
+            },
+            {
+              "id": "tmstep2",
+              "elType": "container",
+              "isInner": false,
+              "elements": [
+                {
+                  "id": "tmstep2a",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "قدم دوم",
+                    "header_size": "h4",
+                    "align": "right",
+                    "title_color": "#0E9D8B",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Vazirmatn",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 13,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "700",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.45,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "tmstep2b",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "هم‌سفرها را دعوت کن",
+                    "header_size": "h3",
+                    "align": "right",
+                    "title_color": "#102B3B",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Vazirmatn",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 20,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "700",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.45,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "tmstep2c",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p>اعضای گروه را اضافه کن تا همه در جریان برنامه باشند.</p>",
+                    "align": "right",
+                    "text_color": "#61717D",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Vazirmatn",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 2,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ],
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 16,
+                  "sizes": []
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "26",
+                  "right": "24",
+                  "bottom": "26",
+                  "left": "24",
+                  "isLinked": false
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_color": "#E4ECEB",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_radius": {
+                  "unit": "px",
+                  "top": "20",
+                  "right": "20",
+                  "bottom": "20",
+                  "left": "20",
+                  "isLinked": true
+                },
+                "box_shadow_box_shadow_type": "yes",
+                "box_shadow_box_shadow": {
+                  "horizontal": 0,
+                  "vertical": 10,
+                  "blur": 28,
+                  "spread": 0,
+                  "color": "rgba(16,43,59,0.07)"
+                }
+              }
+            },
+            {
+              "id": "tmstep3",
+              "elType": "container",
+              "isInner": false,
+              "elements": [
+                {
+                  "id": "tmstep3a",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "قدم سوم",
+                    "header_size": "h4",
+                    "align": "right",
+                    "title_color": "#0E9D8B",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Vazirmatn",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 13,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "700",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.45,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "tmstep3b",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "باهم برنامه‌ریزی کنید",
+                    "header_size": "h3",
+                    "align": "right",
+                    "title_color": "#102B3B",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Vazirmatn",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 20,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "700",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.45,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "tmstep3c",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p>اطلاعات را به‌روز نگه دارید و با خیال راحت راه بیفتید.</p>",
+                    "align": "right",
+                    "text_color": "#61717D",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Vazirmatn",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 2,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ],
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 16,
+                  "sizes": []
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "26",
+                  "right": "24",
+                  "bottom": "26",
+                  "left": "24",
+                  "isLinked": false
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_color": "#E4ECEB",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_radius": {
+                  "unit": "px",
+                  "top": "20",
+                  "right": "20",
+                  "bottom": "20",
+                  "left": "20",
+                  "isLinked": true
+                },
+                "box_shadow_box_shadow_type": "yes",
+                "box_shadow_box_shadow": {
+                  "horizontal": 0,
+                  "vertical": 10,
+                  "blur": 28,
+                  "spread": 0,
+                  "color": "rgba(16,43,59,0.07)"
+                }
+              }
+            }
+          ],
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "row",
+            "flex_gap": {
+              "unit": "px",
+              "size": 18,
+              "sizes": []
+            },
+            "padding": {
+              "unit": "px",
+              "top": "18",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "flex_wrap": "wrap"
+          }
+        }
+      ],
+      "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "flex_gap": {
+          "unit": "px",
+          "size": 16,
+          "sizes": []
+        },
+        "padding": {
+          "unit": "px",
+          "top": "72",
+          "right": "7%",
+          "bottom": "72",
+          "left": "7%",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#EAF5F3"
+      }
+    },
+    {
+      "id": "tmstory26",
+      "elType": "container",
+      "isInner": false,
+      "elements": [
+        {
+          "id": "tmstory-kicker26",
+          "elType": "widget",
+          "widgetType": "heading",
+          "isInner": false,
+          "settings": {
+            "title": "کمتر هماهنگی، بیشتر تجربه",
+            "header_size": "h4",
+            "align": "right",
+            "title_color": "#8FE0D0",
+            "typography_typography": "custom",
+            "typography_font_family": "Vazirmatn",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 13,
+              "sizes": []
+            },
+            "typography_font_weight": "700",
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.45,
+              "sizes": []
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "tmstory-title26",
+          "elType": "widget",
+          "widgetType": "heading",
+          "isInner": false,
+          "settings": {
+            "title": "قرار نیست برنامه‌ریزی، خودش یک سفر سخت باشد.",
+            "header_size": "h2",
+            "align": "right",
+            "title_color": "#FFFFFF",
+            "typography_typography": "custom",
+            "typography_font_family": "Vazirmatn",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 32,
+              "sizes": []
+            },
+            "typography_font_weight": "700",
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.45,
+              "sizes": []
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "tmstory-desc26",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "isInner": false,
+          "settings": {
+            "editor": "<p>دیگر لازم نیست برای پیدا کردن آخرین تصمیم، بین گفتگوها و پیام‌های پراکنده بگردی. یک فضای مشترک داشته باشید و روی لحظه‌هایی تمرکز کنید که ارزش به‌خاطر سپردن دارند.</p>",
+            "align": "right",
+            "text_color": "#E0EDF1",
+            "typography_typography": "custom",
+            "typography_font_family": "Vazirmatn",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 16,
+              "sizes": []
+            },
+            "typography_line_height": {
+              "unit": "em",
+              "size": 2,
+              "sizes": []
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "tmstory-btn26",
+          "elType": "widget",
+          "widgetType": "button",
+          "isInner": false,
+          "settings": {
+            "text": "امکانات TripMate را ببین",
+            "link": {
+              "url": "#features",
+              "is_external": "",
+              "nofollow": ""
+            },
+            "align": "right",
+            "size": "lg",
+            "button_text_color": "#FFFFFF",
+            "background_color": "#FFFFFF",
+            "border_radius": {
+              "unit": "px",
+              "top": "12",
+              "right": "12",
+              "bottom": "12",
+              "left": "12",
+              "isLinked": true
+            },
+            "typography_typography": "custom",
+            "typography_font_family": "Vazirmatn",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 15,
+              "sizes": []
+            },
+            "typography_font_weight": "700",
+            "text_padding": {
+              "unit": "px",
+              "top": "16",
+              "right": "26",
+              "bottom": "16",
+              "left": "26",
+              "isLinked": false
+            }
+          },
+          "elements": []
+        }
+      ],
+      "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "flex_gap": {
+          "unit": "px",
+          "size": 16,
+          "sizes": []
+        },
+        "padding": {
+          "unit": "px",
+          "top": "76",
+          "right": "9%",
+          "bottom": "76",
+          "left": "9%",
+          "isLinked": false
+        },
+        "background_background": "gradient",
+        "background_color": "#102B3B",
+        "background_color_b": "#174B59",
+        "background_gradient_type": "linear",
+        "background_gradient_angle": {
+          "unit": "deg",
+          "size": 120,
+          "sizes": []
+        },
+        "border_radius": {
+          "unit": "px",
+          "top": "26",
+          "right": "26",
+          "bottom": "26",
+          "left": "26",
+          "isLinked": true
+        },
+        "margin": {
+          "unit": "px",
+          "top": "30",
+          "right": "4%",
+          "bottom": "30",
+          "left": "4%",
+          "isLinked": false
+        }
+      }
+    },
+    {
+      "id": "tmfaq26",
+      "elType": "container",
+      "isInner": false,
+      "elements": [
+        {
+          "id": "tmfaq-kicker26",
+          "elType": "widget",
+          "widgetType": "heading",
+          "isInner": false,
+          "settings": {
+            "title": "سؤالات پرتکرار",
+            "header_size": "h4",
+            "align": "right",
+            "title_color": "#0E9D8B",
+            "typography_typography": "custom",
+            "typography_font_family": "Vazirmatn",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 13,
+              "sizes": []
+            },
+            "typography_font_weight": "700",
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.45,
+              "sizes": []
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "tmfaq-title26",
+          "elType": "widget",
+          "widgetType": "heading",
+          "isInner": false,
+          "settings": {
+            "title": "قبل از شروع، این‌ها را بدان",
+            "header_size": "h2",
+            "align": "right",
+            "title_color": "#102B3B",
+            "typography_typography": "custom",
+            "typography_font_family": "Vazirmatn",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 28,
+              "sizes": []
+            },
+            "typography_font_weight": "700",
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.45,
+              "sizes": []
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "tmfaq1",
+          "elType": "container",
+          "isInner": false,
+          "elements": [
+            {
+              "id": "tmfaq1a",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "سؤال ۱",
+                "header_size": "h4",
+                "align": "right",
+                "title_color": "#0E9D8B",
+                "typography_typography": "custom",
+                "typography_font_family": "Vazirmatn",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 13,
+                  "sizes": []
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.45,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "tmfaq1b",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "TripMate برای چه کسانی مناسب است؟",
+                "header_size": "h3",
+                "align": "right",
+                "title_color": "#102B3B",
+                "typography_typography": "custom",
+                "typography_font_family": "Vazirmatn",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 20,
+                  "sizes": []
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.45,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "tmfaq1c",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>برای افرادی که می‌خواهند سفرهایشان را به‌صورت گروهی برنامه‌ریزی و هماهنگ کنند.</p>",
+                "align": "right",
+                "text_color": "#61717D",
+                "typography_typography": "custom",
+                "typography_font_family": "Vazirmatn",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 14,
+                  "sizes": []
+                },
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 2,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            }
+          ],
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+              "unit": "px",
+              "size": 16,
+              "sizes": []
+            },
+            "padding": {
+              "unit": "px",
+              "top": "26",
+              "right": "24",
+              "bottom": "26",
+              "left": "24",
+              "isLinked": false
+            },
+            "background_background": "classic",
+            "background_color": "#FFFFFF",
+            "border_border": "solid",
+            "border_color": "#E4ECEB",
+            "border_width": {
+              "unit": "px",
+              "top": "1",
+              "right": "1",
+              "bottom": "1",
+              "left": "1",
+              "isLinked": true
+            },
+            "border_radius": {
+              "unit": "px",
+              "top": "20",
+              "right": "20",
+              "bottom": "20",
+              "left": "20",
+              "isLinked": true
+            },
+            "box_shadow_box_shadow_type": "yes",
+            "box_shadow_box_shadow": {
+              "horizontal": 0,
+              "vertical": 10,
+              "blur": 28,
+              "spread": 0,
+              "color": "rgba(16,43,59,0.07)"
+            }
+          }
+        },
+        {
+          "id": "tmfaq2",
+          "elType": "container",
+          "isInner": false,
+          "elements": [
+            {
+              "id": "tmfaq2a",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "سؤال ۲",
+                "header_size": "h4",
+                "align": "right",
+                "title_color": "#0E9D8B",
+                "typography_typography": "custom",
+                "typography_font_family": "Vazirmatn",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 13,
+                  "sizes": []
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.45,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "tmfaq2b",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "می‌توانم دوستانم را به سفر دعوت کنم؟",
+                "header_size": "h3",
+                "align": "right",
+                "title_color": "#102B3B",
+                "typography_typography": "custom",
+                "typography_font_family": "Vazirmatn",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 20,
+                  "sizes": []
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.45,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "tmfaq2c",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>بله؛ می‌توانید برای هم‌سفرها دعوت‌نامه ارسال کنید و وضعیت آن‌ها را پیگیری کنید.</p>",
+                "align": "right",
+                "text_color": "#61717D",
+                "typography_typography": "custom",
+                "typography_font_family": "Vazirmatn",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 14,
+                  "sizes": []
+                },
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 2,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            }
+          ],
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+              "unit": "px",
+              "size": 16,
+              "sizes": []
+            },
+            "padding": {
+              "unit": "px",
+              "top": "26",
+              "right": "24",
+              "bottom": "26",
+              "left": "24",
+              "isLinked": false
+            },
+            "background_background": "classic",
+            "background_color": "#FFFFFF",
+            "border_border": "solid",
+            "border_color": "#E4ECEB",
+            "border_width": {
+              "unit": "px",
+              "top": "1",
+              "right": "1",
+              "bottom": "1",
+              "left": "1",
+              "isLinked": true
+            },
+            "border_radius": {
+              "unit": "px",
+              "top": "20",
+              "right": "20",
+              "bottom": "20",
+              "left": "20",
+              "isLinked": true
+            },
+            "box_shadow_box_shadow_type": "yes",
+            "box_shadow_box_shadow": {
+              "horizontal": 0,
+              "vertical": 10,
+              "blur": 28,
+              "spread": 0,
+              "color": "rgba(16,43,59,0.07)"
+            }
+          }
+        },
+        {
+          "id": "tmfaq3",
+          "elType": "container",
+          "isInner": false,
+          "elements": [
+            {
+              "id": "tmfaq3a",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "سؤال ۳",
+                "header_size": "h4",
+                "align": "right",
+                "title_color": "#0E9D8B",
+                "typography_typography": "custom",
+                "typography_font_family": "Vazirmatn",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 13,
+                  "sizes": []
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.45,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "tmfaq3b",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "اطلاعات سفر کجا نمایش داده می‌شود؟",
+                "header_size": "h3",
+                "align": "right",
+                "title_color": "#102B3B",
+                "typography_typography": "custom",
+                "typography_font_family": "Vazirmatn",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 20,
+                  "sizes": []
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.45,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "tmfaq3c",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>اطلاعات سفر در فضای مربوط به همان سفر قرار می‌گیرد و اعضای مجاز می‌توانند به جزئیات مشترک دسترسی داشته باشند.</p>",
+                "align": "right",
+                "text_color": "#61717D",
+                "typography_typography": "custom",
+                "typography_font_family": "Vazirmatn",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 14,
+                  "sizes": []
+                },
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 2,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            }
+          ],
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
+              "unit": "px",
+              "size": 16,
+              "sizes": []
+            },
+            "padding": {
+              "unit": "px",
+              "top": "26",
+              "right": "24",
+              "bottom": "26",
+              "left": "24",
+              "isLinked": false
+            },
+            "background_background": "classic",
+            "background_color": "#FFFFFF",
+            "border_border": "solid",
+            "border_color": "#E4ECEB",
+            "border_width": {
+              "unit": "px",
+              "top": "1",
+              "right": "1",
+              "bottom": "1",
+              "left": "1",
+              "isLinked": true
+            },
+            "border_radius": {
+              "unit": "px",
+              "top": "20",
+              "right": "20",
+              "bottom": "20",
+              "left": "20",
+              "isLinked": true
+            },
+            "box_shadow_box_shadow_type": "yes",
+            "box_shadow_box_shadow": {
+              "horizontal": 0,
+              "vertical": 10,
+              "blur": 28,
+              "spread": 0,
+              "color": "rgba(16,43,59,0.07)"
+            }
+          }
+        }
+      ],
+      "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "flex_gap": {
+          "unit": "px",
+          "size": 16,
+          "sizes": []
+        },
+        "padding": {
+          "unit": "px",
+          "top": "72",
+          "right": "7%",
+          "bottom": "72",
+          "left": "7%",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#F5F9F8"
+      }
+    },
+    {
+      "id": "tmcta26",
+      "elType": "container",
+      "isInner": false,
+      "elements": [
+        {
+          "id": "tmcta-title26",
+          "elType": "widget",
+          "widgetType": "heading",
+          "isInner": false,
+          "settings": {
+            "title": "سفر بعدی، با برنامه‌ای بهتر شروع می‌شود.",
+            "header_size": "h2",
+            "align": "right",
+            "title_color": "#FFFFFF",
+            "typography_typography": "custom",
+            "typography_font_family": "Vazirmatn",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 32,
+              "sizes": []
+            },
+            "typography_font_weight": "700",
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.45,
+              "sizes": []
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "tmcta-desc26",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "isInner": false,
+          "settings": {
+            "editor": "<p>هم‌سفرهایت را دور هم جمع کن و برنامه‌ریزی را از همین‌جا شروع کن.</p>",
+            "align": "right",
+            "text_color": "#DCECEB",
+            "typography_typography": "custom",
+            "typography_font_family": "Vazirmatn",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 16,
+              "sizes": []
+            },
+            "typography_line_height": {
+              "unit": "em",
+              "size": 2,
+              "sizes": []
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "tmcta-button26",
+          "elType": "widget",
+          "widgetType": "button",
+          "isInner": false,
+          "settings": {
+            "text": "شروع برنامه‌ریزی سفر",
+            "link": {
+              "url": "#start",
+              "is_external": "",
+              "nofollow": ""
+            },
+            "align": "right",
+            "size": "lg",
+            "button_text_color": "#FFFFFF",
+            "background_color": "#12A895",
+            "border_radius": {
+              "unit": "px",
+              "top": "12",
+              "right": "12",
+              "bottom": "12",
+              "left": "12",
+              "isLinked": true
+            },
+            "typography_typography": "custom",
+            "typography_font_family": "Vazirmatn",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 15,
+              "sizes": []
+            },
+            "typography_font_weight": "700",
+            "text_padding": {
+              "unit": "px",
+              "top": "16",
+              "right": "26",
+              "bottom": "16",
+              "left": "26",
+              "isLinked": false
+            }
+          },
+          "elements": []
+        }
+      ],
+      "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "flex_gap": {
+          "unit": "px",
+          "size": 18,
+          "sizes": []
+        },
+        "padding": {
+          "unit": "px",
+          "top": "66",
+          "right": "8%",
+          "bottom": "66",
+          "left": "8%",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#0D877B",
+        "border_radius": {
+          "unit": "px",
+          "top": "24",
+          "right": "24",
+          "bottom": "24",
+          "left": "24",
+          "isLinked": true
+        },
+        "margin": {
+          "unit": "px",
+          "top": "28",
+          "right": "4%",
+          "bottom": "28",
+          "left": "4%",
+          "isLinked": false
+        },
+        "css_id": "start"
+      }
+    },
+    {
+      "id": "tmfooter26",
+      "elType": "container",
+      "isInner": false,
+      "elements": [
+        {
+          "id": "tmfooter-logo26",
+          "elType": "widget",
+          "widgetType": "heading",
+          "isInner": false,
+          "settings": {
+            "title": "TripMate",
+            "header_size": "h3",
+            "align": "right",
+            "title_color": "#FFFFFF",
+            "typography_typography": "custom",
+            "typography_font_family": "Vazirmatn",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 22,
+              "sizes": []
+            },
+            "typography_font_weight": "700",
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.45,
+              "sizes": []
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "tmfooter-text26",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "isInner": false,
+          "settings": {
+            "editor": "<p>همراهی بهتر، برای سفرهای به‌یادماندنی‌تر.</p>",
+            "align": "right",
+            "text_color": "#C5D8DB",
+            "typography_typography": "custom",
+            "typography_font_family": "Vazirmatn",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 13,
+              "sizes": []
+            },
+            "typography_line_height": {
+              "unit": "em",
+              "size": 2,
+              "sizes": []
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "tmfooter-links26",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "isInner": false,
+          "settings": {
+            "editor": "<p><a href=\"/privacy-policy/\" style=\"color:#B7E9E0\">حریم خصوصی</a> &nbsp; • &nbsp; <a href=\"/contact/\" style=\"color:#B7E9E0\">تماس با ما</a></p>",
+            "align": "right",
+            "text_color": "#C5D8DB",
+            "typography_typography": "custom",
+            "typography_font_family": "Vazirmatn",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 13,
+              "sizes": []
+            },
+            "typography_line_height": {
+              "unit": "em",
+              "size": 2,
+              "sizes": []
+            }
+          },
+          "elements": []
+        }
+      ],
+      "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "flex_gap": {
+          "unit": "px",
+          "size": 16,
+          "sizes": []
+        },
+        "padding": {
+          "unit": "px",
+          "top": "36",
+          "right": "7%",
+          "bottom": "36",
+          "left": "7%",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#102B3B"
+      }
+    }
+  ]
+}

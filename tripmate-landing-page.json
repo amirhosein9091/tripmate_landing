@@ -1,4 +1,5 @@
- "content": [
+{
+  "content": [
     {
       "id": "tmhero26",
       "elType": "container",
@@ -2667,5 +2668,8 @@
         "background_color": "#102B3B"
       }
     }
-  ]
+  ],
+  "page_settings": {
+    "hide_title": "yes"
+  }
 }

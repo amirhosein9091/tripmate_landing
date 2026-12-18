@@ -1,11 +1,4 @@
-{
-  "title": "TripMate - Landing Page",
-  "type": "page",
-  "version": "0.4",
-  "page_settings": {
-    "hide_title": true
-  },
-  "content": [
+ "content": [
     {
       "id": "tmhero26",
       "elType": "container",

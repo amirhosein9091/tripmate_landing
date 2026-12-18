@@ -1,4 +1,10 @@
 {
+  "title": "TripMate - Landing Page",
+  "type": "page",
+  "version": "0.4",
+  "page_settings": {
+    "hide_title": true
+  },
   "content": [
     {
       "id": "tmhero26",
@@ -2668,11 +2674,5 @@
         "background_color": "#102B3B"
       }
     }
-  ],
-  "page_settings": {
-    "hide_title": true
-  },
-  "title": "TripMate - Landing Page",
-  "type": "page",
-  "version": "0.4"
+  ]
 }

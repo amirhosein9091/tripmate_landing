@@ -2,13 +2,39 @@
   "title": "TripMate - Privacy Policy",
   "type": "page",
   "version": "0.4",
-  "page_settings": {},
+  "page_settings": {
+    "hide_title": true
+  },
   "content": [
     {
       "id": "tmhero01",
       "elType": "container",
       "isInner": false,
       "elements": [
+        {
+          "id": "tmeyebrow1",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "isInner": false,
+          "settings": {
+            "editor": "<p><strong>TRIPMATE&nbsp; / &nbsp; PRIVACY CENTER</strong></p>",
+            "align": "right",
+            "text_color": "#8FE0D0",
+            "typography_typography": "custom",
+            "typography_font_family": "Vazirmatn",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 12,
+              "sizes": []
+            },
+            "typography_line_height": {
+              "unit": "em",
+              "size": 2,
+              "sizes": []
+            }
+          },
+          "elements": []
+        },
         {
           "id": "tmh001",
           "elType": "widget",
@@ -18,15 +44,20 @@
             "title": "سیاست حفظ حریم خصوصی",
             "header_size": "h1",
             "align": "right",
-            "title_color": "#142B3B",
+            "title_color": "#FFFFFF",
             "typography_typography": "custom",
             "typography_font_family": "Vazirmatn",
             "typography_font_size": {
               "unit": "px",
-              "size": 38,
+              "size": 42,
               "sizes": []
             },
-            "typography_font_weight": "700"
+            "typography_font_weight": "700",
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.35,
+              "sizes": []
+            }
           },
           "elements": []
         },
@@ -38,12 +69,12 @@
           "settings": {
             "editor": "<p>در TripMate، حفظ حریم خصوصی و امنیت اطلاعات کاربران اهمیت دارد. در این صفحه توضیح می‌دهیم چه اطلاعاتی ممکن است هنگام استفاده از خدمات جمع‌آوری شود، چرا از آن استفاده می‌کنیم و چه انتخاب‌ها و حقوقی در اختیار شماست.</p><p><strong>آخرین به‌روزرسانی:</strong> [تاریخ انتشار]</p>",
             "align": "right",
-            "text_color": "#536675",
+            "text_color": "#E0EDF1",
             "typography_typography": "custom",
             "typography_font_family": "Vazirmatn",
             "typography_font_size": {
               "unit": "px",
-              "size": 15,
+              "size": 16,
               "sizes": []
             },
             "typography_line_height": {
@@ -60,215 +91,64 @@
         "flex_direction": "column",
         "flex_gap": {
           "unit": "px",
-          "size": 14,
+          "size": 18,
           "sizes": []
         },
         "padding": {
           "unit": "px",
-          "top": "52",
-          "right": "38",
-          "bottom": "52",
-          "left": "38",
+          "top": "64",
+          "right": "52",
+          "bottom": "64",
+          "left": "52",
           "isLinked": false
         },
-        "background_background": "classic",
-        "background_color": "#F1F6F8",
+        "background_background": "gradient",
+        "background_color": "#102B3B",
+        "background_color_b": "#1C5967",
+        "background_gradient_type": "linear",
+        "background_gradient_angle": {
+          "unit": "deg",
+          "size": 125,
+          "sizes": []
+        },
         "border_radius": {
+          "unit": "px",
+          "top": "26",
+          "right": "26",
+          "bottom": "26",
+          "left": "26",
+          "isLinked": true
+        },
+        "margin": {
           "unit": "px",
           "top": "24",
-          "right": "24",
-          "bottom": "24",
-          "left": "24",
-          "isLinked": true
-        }
-      }
-    },
-    {
-      "id": "tmintro02",
-      "elType": "container",
-      "isInner": false,
-      "elements": [
-        {
-          "id": "tmh002",
-          "elType": "widget",
-          "widgetType": "heading",
-          "isInner": false,
-          "settings": {
-            "title": "خلاصه‌ای از موارد مهم",
-            "header_size": "h2",
-            "align": "right",
-            "title_color": "#142B3B",
-            "typography_typography": "custom",
-            "typography_font_family": "Vazirmatn",
-            "typography_font_size": {
-              "unit": "px",
-              "size": 24,
-              "sizes": []
-            },
-            "typography_font_weight": "700"
-          },
-          "elements": []
-        },
-        {
-          "id": "tmt002",
-          "elType": "widget",
-          "widgetType": "text-editor",
-          "isInner": false,
-          "settings": {
-            "editor": "<ul><li>ممکن است برای ایجاد حساب و ارائه امکانات سفر، اطلاعات حساب و اطلاعاتی را که در سفرها ثبت می‌کنید پردازش کنیم.</li><li>اطلاعات سفر و دعوت‌نامه‌ها ممکن است برای اعضایی که به همان سفر دعوت شده‌اند قابل مشاهده باشد.</li><li>اطلاعات شما را نمی‌فروشیم. هرگونه اشتراک‌گذاری با ارائه‌دهندگان خدمات باید فقط در حد نیاز و مطابق این سیاست انجام شود.</li><li>برای درخواست دسترسی، اصلاح یا حذف اطلاعات می‌توانید از راه ارتباطی درج‌شده در انتهای صفحه استفاده کنید.</li></ul><p><em>این خلاصه جایگزین متن کامل سیاست نیست.</em></p>",
-            "align": "right",
-            "text_color": "#536675",
-            "typography_typography": "custom",
-            "typography_font_family": "Vazirmatn",
-            "typography_font_size": {
-              "unit": "px",
-              "size": 15,
-              "sizes": []
-            },
-            "typography_line_height": {
-              "unit": "em",
-              "size": 2,
-              "sizes": []
-            }
-          },
-          "elements": []
-        }
-      ],
-      "settings": {
-        "content_width": "boxed",
-        "flex_direction": "column",
-        "flex_gap": {
-          "unit": "px",
-          "size": 14,
-          "sizes": []
-        },
-        "padding": {
-          "unit": "px",
-          "top": "28",
-          "right": "28",
-          "bottom": "28",
-          "left": "28",
-          "isLinked": false
-        },
-        "background_background": "classic",
-        "background_color": "#FFFFFF",
-        "border_radius": {
-          "unit": "px",
-          "top": "18",
-          "right": "18",
-          "bottom": "18",
-          "left": "18",
-          "isLinked": true
-        }
-      }
-    },
-    {
-      "id": "tmsec01",
-      "elType": "container",
-      "isInner": false,
-      "elements": [
-        {
-          "id": "tmsec01h",
-          "elType": "widget",
-          "widgetType": "heading",
-          "isInner": false,
-          "settings": {
-            "title": "۱. چه اطلاعاتی ممکن است جمع‌آوری شود؟",
-            "header_size": "h2",
-            "align": "right",
-            "title_color": "#142B3B",
-            "typography_typography": "custom",
-            "typography_font_family": "Vazirmatn",
-            "typography_font_size": {
-              "unit": "px",
-              "size": 24,
-              "sizes": []
-            },
-            "typography_font_weight": "700"
-          },
-          "elements": []
-        },
-        {
-          "id": "tmsec01t",
-          "elType": "widget",
-          "widgetType": "text-editor",
-          "isInner": false,
-          "settings": {
-            "editor": "<p>بسته به امکاناتی که استفاده می‌کنید، ممکن است دسته‌های زیر پردازش شوند:</p><ul><li><strong>اطلاعات حساب:</strong> نام، نام کاربری، نشانی ایمیل، شماره تماس یا اطلاعات ورود، در صورتی که برای ثبت‌نام یا ورود ارائه شوند.</li><li><strong>اطلاعات سفر:</strong> عنوان سفر، مقصدها، تاریخ‌ها، برنامه‌ها، یادداشت‌ها و سایر جزئیاتی که خودتان وارد می‌کنید.</li><li><strong>اطلاعات همکاری:</strong> دعوت‌نامه‌ها، عضویت‌ها و تغییراتی که در سفرهای مشترک ثبت می‌شود.</li><li><strong>اطلاعات فنی:</strong> نوع مرورگر و دستگاه، نشانی IP، گزارش خطا و داده‌های امنیتی و عملکردی که به‌صورت متعارف هنگام استفاده از وب‌سایت تولید می‌شوند.</li><li><strong>ارتباطات:</strong> پیام‌ها و اطلاعاتی که هنگام تماس با پشتیبانی یا ارسال درخواست در اختیار ما می‌گذارید.</li></ul><p>لطفاً اطلاعات حساس یا غیرضروری را در بخش‌های عمومی یا مشترک سفر وارد نکنید.</p>",
-            "align": "right",
-            "text_color": "#536675",
-            "typography_typography": "custom",
-            "typography_font_family": "Vazirmatn",
-            "typography_font_size": {
-              "unit": "px",
-              "size": 15,
-              "sizes": []
-            },
-            "typography_line_height": {
-              "unit": "em",
-              "size": 2,
-              "sizes": []
-            }
-          },
-          "elements": []
-        }
-      ],
-      "settings": {
-        "content_width": "boxed",
-        "flex_direction": "column",
-        "flex_gap": {
-          "unit": "px",
-          "size": 14,
-          "sizes": []
-        },
-        "padding": {
-          "unit": "px",
-          "top": "28",
-          "right": "28",
-          "bottom": "28",
-          "left": "28",
-          "isLinked": false
-        },
-        "background_background": "classic",
-        "background_color": "#FFFFFF",
-        "border_radius": {
-          "unit": "px",
-          "top": "18",
-          "right": "18",
-          "bottom": "18",
-          "left": "18",
-          "isLinked": true
-        },
-        "margin": {
-          "unit": "px",
-          "top": "0",
           "right": "0",
-          "bottom": "18",
+          "bottom": "26",
           "left": "0",
           "isLinked": false
         }
       }
     },
     {
-      "id": "tmsec02",
+      "id": "tmnotice01",
       "elType": "container",
       "isInner": false,
       "elements": [
         {
-          "id": "tmsec02h",
+          "id": "tmnoticeh1",
           "elType": "widget",
           "widgetType": "heading",
           "isInner": false,
           "settings": {
-            "title": "۲. از اطلاعات برای چه اهدافی استفاده می‌کنیم؟",
-            "header_size": "h2",
+            "title": "پیش از انتشار این صفحه",
+            "header_size": "h3",
             "align": "right",
-            "title_color": "#142B3B",
+            "title_color": "#132C3A",
             "typography_typography": "custom",
             "typography_font_family": "Vazirmatn",
             "typography_font_size": {
               "unit": "px",
-              "size": 24,
+              "size": 18,
               "sizes": []
             },
             "typography_font_weight": "700"
@@ -276,19 +156,19 @@
           "elements": []
         },
         {
-          "id": "tmsec02t",
+          "id": "tmnoticet1",
           "elType": "widget",
           "widgetType": "text-editor",
           "isInner": false,
           "settings": {
-            "editor": "<p>اطلاعات ممکن است برای ایجاد و مدیریت حساب، ارائه قابلیت‌های برنامه‌ریزی سفر، نمایش اطلاعات به اعضای مجاز یک سفر، ارسال دعوت‌نامه‌ها و اعلان‌های مرتبط، پاسخ‌گویی به درخواست‌ها، حفظ امنیت، جلوگیری از سوءاستفاده، رفع اشکال و بهبود کیفیت خدمات استفاده شود.</p><p>برای اهداف جدید و ناسازگار با موارد بالا، در صورت لزوم اطلاع‌رسانی یا رضایت جداگانه دریافت خواهد شد.</p>",
+            "editor": "<p>موارد داخل کروشه مانند [ایمیل رسمی] باید با اطلاعات واقعی سرویس جایگزین شوند. متن این صفحه یک پیش‌نویس عمومی است و به‌تنهایی تأییدکننده انطباق حقوقی نیست.</p>",
             "align": "right",
-            "text_color": "#536675",
+            "text_color": "#735B32",
             "typography_typography": "custom",
             "typography_font_family": "Vazirmatn",
             "typography_font_size": {
               "unit": "px",
-              "size": 15,
+              "size": 13,
               "sizes": []
             },
             "typography_line_height": {
@@ -301,7 +181,7 @@
         }
       ],
       "settings": {
-        "content_width": "boxed",
+        "content_width": "full",
         "flex_direction": "column",
         "flex_gap": {
           "unit": "px",
@@ -310,14 +190,24 @@
         },
         "padding": {
           "unit": "px",
-          "top": "28",
-          "right": "28",
-          "bottom": "28",
-          "left": "28",
+          "top": "18",
+          "right": "22",
+          "bottom": "18",
+          "left": "22",
           "isLinked": false
         },
         "background_background": "classic",
-        "background_color": "#FFFFFF",
+        "background_color": "#FFF8E9",
+        "border_border": "solid",
+        "border_color": "#F2E4C5",
+        "border_width": {
+          "unit": "px",
+          "top": "1",
+          "right": "1",
+          "bottom": "1",
+          "left": "1",
+          "isLinked": true
+        },
         "border_radius": {
           "unit": "px",
           "top": "18",
@@ -326,700 +216,1420 @@
           "left": "18",
           "isLinked": true
         },
+        "box_shadow_box_shadow_type": "yes",
+        "box_shadow_box_shadow": {
+          "horizontal": 0,
+          "vertical": 8,
+          "blur": 28,
+          "spread": 0,
+          "color": "rgba(20,43,59,0.06)"
+        },
         "margin": {
           "unit": "px",
-          "top": "0",
+          "top": "20",
           "right": "0",
-          "bottom": "18",
+          "bottom": "10",
           "left": "0",
           "isLinked": false
         }
       }
     },
     {
-      "id": "tmsec03",
+      "id": "tmlayout01",
       "elType": "container",
       "isInner": false,
       "elements": [
         {
-          "id": "tmsec03h",
-          "elType": "widget",
-          "widgetType": "heading",
+          "id": "tmmaincol1",
+          "elType": "container",
           "isInner": false,
+          "elements": [
+            {
+              "id": "tmintro02",
+              "elType": "container",
+              "isInner": false,
+              "elements": [
+                {
+                  "id": "tmh002",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "خلاصه‌ای از موارد مهم",
+                    "header_size": "h2",
+                    "align": "right",
+                    "title_color": "#135A55",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Vazirmatn",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 24,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "700"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "tmt002",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<ul><li>ممکن است برای ایجاد حساب و ارائه امکانات سفر، اطلاعات حساب و اطلاعاتی را که در سفرها ثبت می‌کنید پردازش کنیم.</li><li>اطلاعات سفر و دعوت‌نامه‌ها ممکن است برای اعضایی که به همان سفر دعوت شده‌اند قابل مشاهده باشد.</li><li>اطلاعات شما را نمی‌فروشیم. هرگونه اشتراک‌گذاری با ارائه‌دهندگان خدمات باید فقط در حد نیاز و مطابق این سیاست انجام شود.</li><li>برای درخواست دسترسی، اصلاح یا حذف اطلاعات می‌توانید از راه ارتباطی درج‌شده در انتهای صفحه استفاده کنید.</li></ul><p><em>این خلاصه جایگزین متن کامل سیاست نیست.</em></p>",
+                    "align": "right",
+                    "text_color": "#536675",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Vazirmatn",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 15,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 2,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ],
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 14,
+                  "sizes": []
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "26",
+                  "right": "30",
+                  "bottom": "26",
+                  "left": "30",
+                  "isLinked": false
+                },
+                "background_background": "classic",
+                "background_color": "#EAF5F3",
+                "border_border": "solid",
+                "border_color": "#D6EAE5",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_radius": {
+                  "unit": "px",
+                  "top": "18",
+                  "right": "18",
+                  "bottom": "18",
+                  "left": "18",
+                  "isLinked": true
+                },
+                "box_shadow_box_shadow_type": "yes",
+                "box_shadow_box_shadow": {
+                  "horizontal": 0,
+                  "vertical": 8,
+                  "blur": 28,
+                  "spread": 0,
+                  "color": "rgba(20,43,59,0.06)"
+                },
+                "margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "24",
+                  "left": "0",
+                  "isLinked": false
+                }
+              }
+            },
+            {
+              "id": "tmsec01",
+              "elType": "container",
+              "isInner": false,
+              "elements": [
+                {
+                  "id": "tmsec01h",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "۱. چه اطلاعاتی ممکن است جمع‌آوری شود؟",
+                    "header_size": "h2",
+                    "align": "right",
+                    "title_color": "#173A49",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Vazirmatn",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 22,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "700"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "tmsec01t",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p>بسته به امکاناتی که استفاده می‌کنید، ممکن است دسته‌های زیر پردازش شوند:</p><ul><li><strong>اطلاعات حساب:</strong> نام، نام کاربری، نشانی ایمیل، شماره تماس یا اطلاعات ورود، در صورتی که برای ثبت‌نام یا ورود ارائه شوند.</li><li><strong>اطلاعات سفر:</strong> عنوان سفر، مقصدها، تاریخ‌ها، برنامه‌ها، یادداشت‌ها و سایر جزئیاتی که خودتان وارد می‌کنید.</li><li><strong>اطلاعات همکاری:</strong> دعوت‌نامه‌ها، عضویت‌ها و تغییراتی که در سفرهای مشترک ثبت می‌شود.</li><li><strong>اطلاعات فنی:</strong> نوع مرورگر و دستگاه، نشانی IP، گزارش خطا و داده‌های امنیتی و عملکردی که به‌صورت متعارف هنگام استفاده از وب‌سایت تولید می‌شوند.</li><li><strong>ارتباطات:</strong> پیام‌ها و اطلاعاتی که هنگام تماس با پشتیبانی یا ارسال درخواست در اختیار ما می‌گذارید.</li></ul><p>لطفاً اطلاعات حساس یا غیرضروری را در بخش‌های عمومی یا مشترک سفر وارد نکنید.</p>",
+                    "align": "right",
+                    "text_color": "#536675",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Vazirmatn",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 15,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 2,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ],
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 14,
+                  "sizes": []
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "26",
+                  "right": "28",
+                  "bottom": "26",
+                  "left": "28",
+                  "isLinked": false
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_color": "#E3EBEF",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_radius": {
+                  "unit": "px",
+                  "top": "18",
+                  "right": "18",
+                  "bottom": "18",
+                  "left": "18",
+                  "isLinked": true
+                },
+                "box_shadow_box_shadow_type": "yes",
+                "box_shadow_box_shadow": {
+                  "horizontal": 0,
+                  "vertical": 8,
+                  "blur": 28,
+                  "spread": 0,
+                  "color": "rgba(20,43,59,0.06)"
+                },
+                "css_id": "privacy-account",
+                "margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "16",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "border_right_border": "solid",
+                "border_right_width": {
+                  "unit": "px",
+                  "size": 4
+                },
+                "border_right_color": "#2BAA98"
+              }
+            },
+            {
+              "id": "tmsec02",
+              "elType": "container",
+              "isInner": false,
+              "elements": [
+                {
+                  "id": "tmsec02h",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "۲. از اطلاعات برای چه اهدافی استفاده می‌کنیم؟",
+                    "header_size": "h2",
+                    "align": "right",
+                    "title_color": "#173A49",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Vazirmatn",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 22,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "700"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "tmsec02t",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p>اطلاعات ممکن است برای ایجاد و مدیریت حساب، ارائه قابلیت‌های برنامه‌ریزی سفر، نمایش اطلاعات به اعضای مجاز یک سفر، ارسال دعوت‌نامه‌ها و اعلان‌های مرتبط، پاسخ‌گویی به درخواست‌ها، حفظ امنیت، جلوگیری از سوءاستفاده، رفع اشکال و بهبود کیفیت خدمات استفاده شود.</p><p>برای اهداف جدید و ناسازگار با موارد بالا، در صورت لزوم اطلاع‌رسانی یا رضایت جداگانه دریافت خواهد شد.</p>",
+                    "align": "right",
+                    "text_color": "#536675",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Vazirmatn",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 15,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 2,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ],
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 14,
+                  "sizes": []
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "26",
+                  "right": "28",
+                  "bottom": "26",
+                  "left": "28",
+                  "isLinked": false
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_color": "#E3EBEF",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_radius": {
+                  "unit": "px",
+                  "top": "18",
+                  "right": "18",
+                  "bottom": "18",
+                  "left": "18",
+                  "isLinked": true
+                },
+                "box_shadow_box_shadow_type": "yes",
+                "box_shadow_box_shadow": {
+                  "horizontal": 0,
+                  "vertical": 8,
+                  "blur": 28,
+                  "spread": 0,
+                  "color": "rgba(20,43,59,0.06)"
+                },
+                "css_id": "privacy-use",
+                "margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "16",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "border_right_border": "solid",
+                "border_right_width": {
+                  "unit": "px",
+                  "size": 4
+                },
+                "border_right_color": "#2BAA98"
+              }
+            },
+            {
+              "id": "tmsec03",
+              "elType": "container",
+              "isInner": false,
+              "elements": [
+                {
+                  "id": "tmsec03h",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "۳. چه کسانی ممکن است اطلاعات را ببینند؟",
+                    "header_size": "h2",
+                    "align": "right",
+                    "title_color": "#173A49",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Vazirmatn",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 22,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "700"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "tmsec03t",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p>اطلاعات حساب و محتوای سفر فقط باید در چارچوب قابلیت‌های سرویس و مجوزهای دسترسی نمایش داده شود. برای نمونه، اطلاعاتی که در یک سفر مشترک ثبت می‌کنید ممکن است در دسترس اعضای همان سفر قرار گیرد. پیش از افزودن اطلاعات، مخاطبان و سطح اشتراک‌گذاری آن را بررسی کنید.</p><p>همچنین ممکن است دسترسی محدود برای کارکنان مجاز یا ارائه‌دهندگان خدمات فنی، میزبانی، امنیت و نگهداری سامانه ضروری باشد. این دسترسی باید به میزان لازم محدود شود.</p>",
+                    "align": "right",
+                    "text_color": "#536675",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Vazirmatn",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 15,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 2,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ],
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 14,
+                  "sizes": []
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "26",
+                  "right": "28",
+                  "bottom": "26",
+                  "left": "28",
+                  "isLinked": false
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_color": "#E3EBEF",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_radius": {
+                  "unit": "px",
+                  "top": "18",
+                  "right": "18",
+                  "bottom": "18",
+                  "left": "18",
+                  "isLinked": true
+                },
+                "box_shadow_box_shadow_type": "yes",
+                "box_shadow_box_shadow": {
+                  "horizontal": 0,
+                  "vertical": 8,
+                  "blur": 28,
+                  "spread": 0,
+                  "color": "rgba(20,43,59,0.06)"
+                },
+                "css_id": "privacy-access",
+                "margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "16",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "border_right_border": "solid",
+                "border_right_width": {
+                  "unit": "px",
+                  "size": 4
+                },
+                "border_right_color": "#2BAA98"
+              }
+            },
+            {
+              "id": "tmsec04",
+              "elType": "container",
+              "isInner": false,
+              "elements": [
+                {
+                  "id": "tmsec04h",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "۴. اشتراک‌گذاری با اشخاص ثالث",
+                    "header_size": "h2",
+                    "align": "right",
+                    "title_color": "#173A49",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Vazirmatn",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 22,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "700"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "tmsec04t",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p>اطلاعات شخصی را برای فروش یا اجاره در اختیار اشخاص ثالث قرار نمی‌دهیم. در صورت استفاده از خدمات زیرساختی یا فنی، ممکن است داده‌های لازم در حد ارائه همان خدمت با ارائه‌دهنده مربوط به اشتراک گذاشته شود. در صورت الزام قانونی یا برای حفاظت از حقوق و امنیت کاربران و سرویس نیز ممکن است اطلاعات طبق قانون افشا شود.</p><p>نام ارائه‌دهندگان واقعی، محل پردازش داده و پیوند سیاست‌های آن‌ها باید پیش از انتشار این صفحه توسط مالک سرویس تکمیل شود: <strong>[فهرست ارائه‌دهندگان و سرویس‌های ثالث]</strong>.</p>",
+                    "align": "right",
+                    "text_color": "#536675",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Vazirmatn",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 15,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 2,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ],
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 14,
+                  "sizes": []
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "26",
+                  "right": "28",
+                  "bottom": "26",
+                  "left": "28",
+                  "isLinked": false
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_color": "#E3EBEF",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_radius": {
+                  "unit": "px",
+                  "top": "18",
+                  "right": "18",
+                  "bottom": "18",
+                  "left": "18",
+                  "isLinked": true
+                },
+                "box_shadow_box_shadow_type": "yes",
+                "box_shadow_box_shadow": {
+                  "horizontal": 0,
+                  "vertical": 8,
+                  "blur": 28,
+                  "spread": 0,
+                  "color": "rgba(20,43,59,0.06)"
+                },
+                "css_id": "privacy-third-parties",
+                "margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "16",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "border_right_border": "solid",
+                "border_right_width": {
+                  "unit": "px",
+                  "size": 4
+                },
+                "border_right_color": "#2BAA98"
+              }
+            },
+            {
+              "id": "tmsec05",
+              "elType": "container",
+              "isInner": false,
+              "elements": [
+                {
+                  "id": "tmsec05h",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "۵. کوکی‌ها و فناوری‌های مشابه",
+                    "header_size": "h2",
+                    "align": "right",
+                    "title_color": "#173A49",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Vazirmatn",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 22,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "700"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "tmsec05t",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p>وب‌سایت ممکن است از کوکی‌ها یا فناوری‌های مشابه برای عملکرد ضروری، حفظ نشست ورود، امنیت و ذخیره ترجیحات استفاده کند. اگر ابزارهای تحلیل آماری یا تبلیغاتی فعال باشند، نوع داده‌های جمع‌آوری‌شده و شیوه مدیریت رضایت باید در این بخش به‌طور دقیق اعلام شود.</p><p><strong>وضعیت ابزارهای تحلیل و تبلیغات:</strong> [نام ابزارها یا عبارت «استفاده نمی‌شود» را پس از بررسی درج کنید].</p>",
+                    "align": "right",
+                    "text_color": "#536675",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Vazirmatn",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 15,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 2,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ],
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 14,
+                  "sizes": []
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "26",
+                  "right": "28",
+                  "bottom": "26",
+                  "left": "28",
+                  "isLinked": false
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_color": "#E3EBEF",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_radius": {
+                  "unit": "px",
+                  "top": "18",
+                  "right": "18",
+                  "bottom": "18",
+                  "left": "18",
+                  "isLinked": true
+                },
+                "box_shadow_box_shadow_type": "yes",
+                "box_shadow_box_shadow": {
+                  "horizontal": 0,
+                  "vertical": 8,
+                  "blur": 28,
+                  "spread": 0,
+                  "color": "rgba(20,43,59,0.06)"
+                },
+                "css_id": "privacy-cookies",
+                "margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "16",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "border_right_border": "solid",
+                "border_right_width": {
+                  "unit": "px",
+                  "size": 4
+                },
+                "border_right_color": "#2BAA98"
+              }
+            },
+            {
+              "id": "tmsec06",
+              "elType": "container",
+              "isInner": false,
+              "elements": [
+                {
+                  "id": "tmsec06h",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "۶. نگهداری و امنیت اطلاعات",
+                    "header_size": "h2",
+                    "align": "right",
+                    "title_color": "#173A49",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Vazirmatn",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 22,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "700"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "tmsec06t",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p>اطلاعات فقط تا زمانی نگهداری می‌شود که برای اهداف اعلام‌شده، ارائه خدمات، رسیدگی به اختلافات یا رعایت الزامات قانونی لازم باشد. مدت دقیق نگهداری به نوع داده و شرایط استفاده بستگی دارد: <strong>[مدت‌ها و معیارهای حذف اطلاعات را مشخص کنید]</strong>.</p><p>اقدامات متعارف فنی و سازمانی برای محافظت از داده‌ها در برابر دسترسی غیرمجاز، افشا، تغییر یا نابودی اتخاذ می‌شود؛ با این حال هیچ روش انتقال یا ذخیره‌سازی اطلاعات را نمی‌توان کاملاً بدون ریسک تضمین کرد.</p>",
+                    "align": "right",
+                    "text_color": "#536675",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Vazirmatn",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 15,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 2,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ],
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 14,
+                  "sizes": []
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "26",
+                  "right": "28",
+                  "bottom": "26",
+                  "left": "28",
+                  "isLinked": false
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_color": "#E3EBEF",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_radius": {
+                  "unit": "px",
+                  "top": "18",
+                  "right": "18",
+                  "bottom": "18",
+                  "left": "18",
+                  "isLinked": true
+                },
+                "box_shadow_box_shadow_type": "yes",
+                "box_shadow_box_shadow": {
+                  "horizontal": 0,
+                  "vertical": 8,
+                  "blur": 28,
+                  "spread": 0,
+                  "color": "rgba(20,43,59,0.06)"
+                },
+                "css_id": "privacy-security",
+                "margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "16",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "border_right_border": "solid",
+                "border_right_width": {
+                  "unit": "px",
+                  "size": 4
+                },
+                "border_right_color": "#2BAA98"
+              }
+            },
+            {
+              "id": "tmsec07",
+              "elType": "container",
+              "isInner": false,
+              "elements": [
+                {
+                  "id": "tmsec07h",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "۷. حقوق و انتخاب‌های شما",
+                    "header_size": "h2",
+                    "align": "right",
+                    "title_color": "#173A49",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Vazirmatn",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 22,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "700"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "tmsec07t",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p>با توجه به قوانین قابل اعمال و شرایط درخواست، ممکن است بتوانید درخواست دسترسی به اطلاعات، اصلاح داده‌های نادرست، حذف اطلاعات، محدودسازی یا مخالفت با برخی پردازش‌ها، دریافت نسخه‌ای از داده‌ها یا پس‌گرفتن رضایت را مطرح کنید. حذف برخی اطلاعات ممکن است بر امکان استفاده از بخشی از خدمات اثر بگذارد یا به‌دلیل تعهد قانونی قابل انجام نباشد.</p><p>برای ثبت درخواست، از راه ارتباطی انتهای صفحه استفاده کنید. برای حفاظت از حساب، ممکن است پیش از اقدام هویت شما بررسی شود.</p>",
+                    "align": "right",
+                    "text_color": "#536675",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Vazirmatn",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 15,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 2,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ],
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 14,
+                  "sizes": []
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "26",
+                  "right": "28",
+                  "bottom": "26",
+                  "left": "28",
+                  "isLinked": false
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_color": "#E3EBEF",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_radius": {
+                  "unit": "px",
+                  "top": "18",
+                  "right": "18",
+                  "bottom": "18",
+                  "left": "18",
+                  "isLinked": true
+                },
+                "box_shadow_box_shadow_type": "yes",
+                "box_shadow_box_shadow": {
+                  "horizontal": 0,
+                  "vertical": 8,
+                  "blur": 28,
+                  "spread": 0,
+                  "color": "rgba(20,43,59,0.06)"
+                },
+                "css_id": "privacy-rights",
+                "margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "16",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "border_right_border": "solid",
+                "border_right_width": {
+                  "unit": "px",
+                  "size": 4
+                },
+                "border_right_color": "#2BAA98"
+              }
+            },
+            {
+              "id": "tmsec08",
+              "elType": "container",
+              "isInner": false,
+              "elements": [
+                {
+                  "id": "tmsec08h",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "۸. حریم خصوصی کودکان",
+                    "header_size": "h2",
+                    "align": "right",
+                    "title_color": "#173A49",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Vazirmatn",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 22,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "700"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "tmsec08t",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p>این سرویس برای استفاده مستقل کودکان طراحی نشده است. اگر متوجه شویم اطلاعات شخصی کودک بدون مجوز قانونی لازم در اختیار ما قرار گرفته، اقدامات متناسب برای بررسی و حذف آن انجام خواهیم داد. والدین یا سرپرستان می‌توانند از طریق راه ارتباطی زیر با ما تماس بگیرند.</p>",
+                    "align": "right",
+                    "text_color": "#536675",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Vazirmatn",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 15,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 2,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ],
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 14,
+                  "sizes": []
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "26",
+                  "right": "28",
+                  "bottom": "26",
+                  "left": "28",
+                  "isLinked": false
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_color": "#E3EBEF",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_radius": {
+                  "unit": "px",
+                  "top": "18",
+                  "right": "18",
+                  "bottom": "18",
+                  "left": "18",
+                  "isLinked": true
+                },
+                "box_shadow_box_shadow_type": "yes",
+                "box_shadow_box_shadow": {
+                  "horizontal": 0,
+                  "vertical": 8,
+                  "blur": 28,
+                  "spread": 0,
+                  "color": "rgba(20,43,59,0.06)"
+                },
+                "css_id": "privacy-children",
+                "margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "16",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "border_right_border": "solid",
+                "border_right_width": {
+                  "unit": "px",
+                  "size": 4
+                },
+                "border_right_color": "#2BAA98"
+              }
+            },
+            {
+              "id": "tmsec09",
+              "elType": "container",
+              "isInner": false,
+              "elements": [
+                {
+                  "id": "tmsec09h",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "۹. انتقال برون‌مرزی اطلاعات و تغییرات سیاست",
+                    "header_size": "h2",
+                    "align": "right",
+                    "title_color": "#173A49",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Vazirmatn",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 22,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "700"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "tmsec09t",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p>بسته به محل میزبانی سرورها و ارائه‌دهندگان خدمات، ممکن است اطلاعات در کشورهایی غیر از محل اقامت شما پردازش شود. پیش از انتشار، کشورها و سازوکارهای قانونی انتقال داده را در صورت کاربرد مشخص کنید: <strong>[کشورها و مبنای انتقال، در صورت وجود]</strong>.</p><p>ممکن است این سیاست در اثر تغییر خدمات یا الزامات قانونی به‌روزرسانی شود. نسخه جدید همراه با تاریخ به‌روزرسانی در همین صفحه منتشر خواهد شد.</p>",
+                    "align": "right",
+                    "text_color": "#536675",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Vazirmatn",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 15,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 2,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ],
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 14,
+                  "sizes": []
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "26",
+                  "right": "28",
+                  "bottom": "26",
+                  "left": "28",
+                  "isLinked": false
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_color": "#E3EBEF",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_radius": {
+                  "unit": "px",
+                  "top": "18",
+                  "right": "18",
+                  "bottom": "18",
+                  "left": "18",
+                  "isLinked": true
+                },
+                "box_shadow_box_shadow_type": "yes",
+                "box_shadow_box_shadow": {
+                  "horizontal": 0,
+                  "vertical": 8,
+                  "blur": 28,
+                  "spread": 0,
+                  "color": "rgba(20,43,59,0.06)"
+                },
+                "css_id": "privacy-transfers",
+                "margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "16",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "border_right_border": "solid",
+                "border_right_width": {
+                  "unit": "px",
+                  "size": 4
+                },
+                "border_right_color": "#2BAA98"
+              }
+            },
+            {
+              "id": "tmcontact10",
+              "elType": "container",
+              "isInner": false,
+              "elements": [
+                {
+                  "id": "tmh010",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "۱۰. ارتباط با ما",
+                    "header_size": "h2",
+                    "align": "right",
+                    "title_color": "#15394A",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Vazirmatn",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 24,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "700"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "tmt010",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p>برای پرسش یا درخواست مرتبط با حریم خصوصی و اطلاعات شخصی با ما تماس بگیرید:</p><p><strong>مالک یا مسئول سرویس:</strong> [نام شخص یا شرکت]<br><strong>ایمیل:</strong> [ایمیل رسمی حریم خصوصی]<br><strong>نشانی:</strong> [نشانی پستی، در صورت نیاز]<br><strong>قانون و مرجع رسیدگی:</strong> [کشور و اطلاعات مربوط، پس از بررسی حقوقی]</p><p>لطفاً اطلاعات حساس مانند رمز عبور را در ایمیل ارسال نکنید.</p>",
+                    "align": "right",
+                    "text_color": "#536675",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Vazirmatn",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 15,
+                      "sizes": []
+                    },
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 2,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ],
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 14,
+                  "sizes": []
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "32",
+                  "right": "32",
+                  "bottom": "32",
+                  "left": "32",
+                  "isLinked": false
+                },
+                "background_background": "gradient",
+                "background_color": "#EAF2F6",
+                "border_border": "solid",
+                "border_color": "#D9E5EB",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_radius": {
+                  "unit": "px",
+                  "top": "18",
+                  "right": "18",
+                  "bottom": "18",
+                  "left": "18",
+                  "isLinked": true
+                },
+                "box_shadow_box_shadow_type": "yes",
+                "box_shadow_box_shadow": {
+                  "horizontal": 0,
+                  "vertical": 8,
+                  "blur": 28,
+                  "spread": 0,
+                  "color": "rgba(20,43,59,0.06)"
+                },
+                "background_color_b": "#F4F8FA",
+                "background_gradient_type": "linear",
+                "background_gradient_angle": {
+                  "unit": "deg",
+                  "size": 115,
+                  "sizes": []
+                }
+              }
+            }
+          ],
           "settings": {
-            "title": "۳. چه کسانی ممکن است اطلاعات را ببینند؟",
-            "header_size": "h2",
-            "align": "right",
-            "title_color": "#142B3B",
-            "typography_typography": "custom",
-            "typography_font_family": "Vazirmatn",
-            "typography_font_size": {
+            "width": {
+              "unit": "%",
+              "size": 71
+            },
+            "flex_direction": "column",
+            "flex_gap": {
               "unit": "px",
-              "size": 24,
+              "size": 0,
               "sizes": []
             },
-            "typography_font_weight": "700"
-          },
-          "elements": []
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            }
+          }
         },
         {
-          "id": "tmsec03t",
-          "elType": "widget",
-          "widgetType": "text-editor",
+          "id": "tmsidebar1",
+          "elType": "container",
           "isInner": false,
+          "elements": [
+            {
+              "id": "tmsidebadge",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p style=\"margin:0;color:#168A7B;font-size:12px;font-weight:700;letter-spacing:1px\">راهنمای صفحه</p>",
+                "align": "right",
+                "text_color": "#536675",
+                "typography_typography": "custom",
+                "typography_font_family": "Vazirmatn",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 15,
+                  "sizes": []
+                },
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 2,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "tmsidetitle",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "دسترسی سریع",
+                "header_size": "h3",
+                "align": "right",
+                "title_color": "#132C3A",
+                "typography_typography": "custom",
+                "typography_font_family": "Vazirmatn",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 19,
+                  "sizes": []
+                },
+                "typography_font_weight": "700"
+              },
+              "elements": []
+            },
+            {
+              "id": "tmsidelinks",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<ul style=\"list-style:none;padding:0;margin:0\"><li style=\"margin:0 0 10px\"><a href=\"#privacy-account\" style=\"color:#42616E;text-decoration:none\">۱. چه اطلاعاتی ممکن است جمع‌آوری شود؟</a></li><li style=\"margin:0 0 10px\"><a href=\"#privacy-use\" style=\"color:#42616E;text-decoration:none\">۲. از اطلاعات برای چه اهدافی استفاده می‌کنیم؟</a></li><li style=\"margin:0 0 10px\"><a href=\"#privacy-access\" style=\"color:#42616E;text-decoration:none\">۳. چه کسانی ممکن است اطلاعات را ببینند؟</a></li><li style=\"margin:0 0 10px\"><a href=\"#privacy-third-parties\" style=\"color:#42616E;text-decoration:none\">۴. اشتراک‌گذاری با اشخاص ثالث</a></li><li style=\"margin:0 0 10px\"><a href=\"#privacy-cookies\" style=\"color:#42616E;text-decoration:none\">۵. کوکی‌ها و فناوری‌های مشابه</a></li><li style=\"margin:0 0 10px\"><a href=\"#privacy-security\" style=\"color:#42616E;text-decoration:none\">۶. نگهداری و امنیت اطلاعات</a></li><li style=\"margin:0 0 10px\"><a href=\"#privacy-rights\" style=\"color:#42616E;text-decoration:none\">۷. حقوق و انتخاب‌های شما</a></li><li style=\"margin:0 0 10px\"><a href=\"#privacy-children\" style=\"color:#42616E;text-decoration:none\">۸. حریم خصوصی کودکان</a></li><li style=\"margin:0 0 10px\"><a href=\"#privacy-transfers\" style=\"color:#42616E;text-decoration:none\">۹. انتقال برون‌مرزی اطلاعات و تغییرات سیاست</a></li></ul><p style=\"font-size:13px;color:#71838D;border-top:1px solid #E5ECEF;padding-top:14px;margin-top:18px\">برای درخواست‌های مربوط به اطلاعات شخصی، به بخش ارتباط با ما در انتهای صفحه بروید.</p>",
+                "align": "right",
+                "text_color": "#536675",
+                "typography_typography": "custom",
+                "typography_font_family": "Vazirmatn",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 15,
+                  "sizes": []
+                },
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 2,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            }
+          ],
           "settings": {
-            "editor": "<p>اطلاعات حساب و محتوای سفر فقط باید در چارچوب قابلیت‌های سرویس و مجوزهای دسترسی نمایش داده شود. برای نمونه، اطلاعاتی که در یک سفر مشترک ثبت می‌کنید ممکن است در دسترس اعضای همان سفر قرار گیرد. پیش از افزودن اطلاعات، مخاطبان و سطح اشتراک‌گذاری آن را بررسی کنید.</p><p>همچنین ممکن است دسترسی محدود برای کارکنان مجاز یا ارائه‌دهندگان خدمات فنی، میزبانی، امنیت و نگهداری سامانه ضروری باشد. این دسترسی باید به میزان لازم محدود شود.</p>",
-            "align": "right",
-            "text_color": "#536675",
-            "typography_typography": "custom",
-            "typography_font_family": "Vazirmatn",
-            "typography_font_size": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "flex_gap": {
               "unit": "px",
-              "size": 15,
+              "size": 14,
               "sizes": []
             },
-            "typography_line_height": {
-              "unit": "em",
-              "size": 2,
-              "sizes": []
-            }
-          },
-          "elements": []
+            "padding": {
+              "unit": "px",
+              "top": "24",
+              "right": "22",
+              "bottom": "24",
+              "left": "22",
+              "isLinked": false
+            },
+            "background_background": "classic",
+            "background_color": "#F7FAFB",
+            "border_border": "solid",
+            "border_color": "#E5ECEF",
+            "border_width": {
+              "unit": "px",
+              "top": "1",
+              "right": "1",
+              "bottom": "1",
+              "left": "1",
+              "isLinked": true
+            },
+            "border_radius": {
+              "unit": "px",
+              "top": "18",
+              "right": "18",
+              "bottom": "18",
+              "left": "18",
+              "isLinked": true
+            },
+            "box_shadow_box_shadow_type": "yes",
+            "box_shadow_box_shadow": {
+              "horizontal": 0,
+              "vertical": 8,
+              "blur": 28,
+              "spread": 0,
+              "color": "rgba(20,43,59,0.06)"
+            },
+            "width": {
+              "unit": "%",
+              "size": 29
+            },
+            "align_items": "stretch",
+            "position": "sticky",
+            "_flex_align_self": "flex-start"
+          }
         }
       ],
       "settings": {
         "content_width": "boxed",
-        "flex_direction": "column",
+        "flex_direction": "row",
+        "flex_wrap": "nowrap",
+        "align_items": "flex-start",
+        "justify_content": "space-between",
         "flex_gap": {
           "unit": "px",
-          "size": 14,
+          "size": 24,
           "sizes": []
         },
         "padding": {
-          "unit": "px",
-          "top": "28",
-          "right": "28",
-          "bottom": "28",
-          "left": "28",
-          "isLinked": false
-        },
-        "background_background": "classic",
-        "background_color": "#FFFFFF",
-        "border_radius": {
-          "unit": "px",
-          "top": "18",
-          "right": "18",
-          "bottom": "18",
-          "left": "18",
-          "isLinked": true
-        },
-        "margin": {
           "unit": "px",
           "top": "0",
           "right": "0",
-          "bottom": "18",
+          "bottom": "30",
           "left": "0",
           "isLinked": false
-        }
-      }
-    },
-    {
-      "id": "tmsec04",
-      "elType": "container",
-      "isInner": false,
-      "elements": [
-        {
-          "id": "tmsec04h",
-          "elType": "widget",
-          "widgetType": "heading",
-          "isInner": false,
-          "settings": {
-            "title": "۴. اشتراک‌گذاری با اشخاص ثالث",
-            "header_size": "h2",
-            "align": "right",
-            "title_color": "#142B3B",
-            "typography_typography": "custom",
-            "typography_font_family": "Vazirmatn",
-            "typography_font_size": {
-              "unit": "px",
-              "size": 24,
-              "sizes": []
-            },
-            "typography_font_weight": "700"
-          },
-          "elements": []
-        },
-        {
-          "id": "tmsec04t",
-          "elType": "widget",
-          "widgetType": "text-editor",
-          "isInner": false,
-          "settings": {
-            "editor": "<p>اطلاعات شخصی را برای فروش یا اجاره در اختیار اشخاص ثالث قرار نمی‌دهیم. در صورت استفاده از خدمات زیرساختی یا فنی، ممکن است داده‌های لازم در حد ارائه همان خدمت با ارائه‌دهنده مربوط به اشتراک گذاشته شود. در صورت الزام قانونی یا برای حفاظت از حقوق و امنیت کاربران و سرویس نیز ممکن است اطلاعات طبق قانون افشا شود.</p><p>نام ارائه‌دهندگان واقعی، محل پردازش داده و پیوند سیاست‌های آن‌ها باید پیش از انتشار این صفحه توسط مالک سرویس تکمیل شود: <strong>[فهرست ارائه‌دهندگان و سرویس‌های ثالث]</strong>.</p>",
-            "align": "right",
-            "text_color": "#536675",
-            "typography_typography": "custom",
-            "typography_font_family": "Vazirmatn",
-            "typography_font_size": {
-              "unit": "px",
-              "size": 15,
-              "sizes": []
-            },
-            "typography_line_height": {
-              "unit": "em",
-              "size": 2,
-              "sizes": []
-            }
-          },
-          "elements": []
-        }
-      ],
-      "settings": {
-        "content_width": "boxed",
-        "flex_direction": "column",
-        "flex_gap": {
-          "unit": "px",
-          "size": 14,
-          "sizes": []
-        },
-        "padding": {
-          "unit": "px",
-          "top": "28",
-          "right": "28",
-          "bottom": "28",
-          "left": "28",
-          "isLinked": false
-        },
-        "background_background": "classic",
-        "background_color": "#FFFFFF",
-        "border_radius": {
-          "unit": "px",
-          "top": "18",
-          "right": "18",
-          "bottom": "18",
-          "left": "18",
-          "isLinked": true
-        },
-        "margin": {
-          "unit": "px",
-          "top": "0",
-          "right": "0",
-          "bottom": "18",
-          "left": "0",
-          "isLinked": false
-        }
-      }
-    },
-    {
-      "id": "tmsec05",
-      "elType": "container",
-      "isInner": false,
-      "elements": [
-        {
-          "id": "tmsec05h",
-          "elType": "widget",
-          "widgetType": "heading",
-          "isInner": false,
-          "settings": {
-            "title": "۵. کوکی‌ها و فناوری‌های مشابه",
-            "header_size": "h2",
-            "align": "right",
-            "title_color": "#142B3B",
-            "typography_typography": "custom",
-            "typography_font_family": "Vazirmatn",
-            "typography_font_size": {
-              "unit": "px",
-              "size": 24,
-              "sizes": []
-            },
-            "typography_font_weight": "700"
-          },
-          "elements": []
-        },
-        {
-          "id": "tmsec05t",
-          "elType": "widget",
-          "widgetType": "text-editor",
-          "isInner": false,
-          "settings": {
-            "editor": "<p>وب‌سایت ممکن است از کوکی‌ها یا فناوری‌های مشابه برای عملکرد ضروری، حفظ نشست ورود، امنیت و ذخیره ترجیحات استفاده کند. اگر ابزارهای تحلیل آماری یا تبلیغاتی فعال باشند، نوع داده‌های جمع‌آوری‌شده و شیوه مدیریت رضایت باید در این بخش به‌طور دقیق اعلام شود.</p><p><strong>وضعیت ابزارهای تحلیل و تبلیغات:</strong> [نام ابزارها یا عبارت «استفاده نمی‌شود» را پس از بررسی درج کنید].</p>",
-            "align": "right",
-            "text_color": "#536675",
-            "typography_typography": "custom",
-            "typography_font_family": "Vazirmatn",
-            "typography_font_size": {
-              "unit": "px",
-              "size": 15,
-              "sizes": []
-            },
-            "typography_line_height": {
-              "unit": "em",
-              "size": 2,
-              "sizes": []
-            }
-          },
-          "elements": []
-        }
-      ],
-      "settings": {
-        "content_width": "boxed",
-        "flex_direction": "column",
-        "flex_gap": {
-          "unit": "px",
-          "size": 14,
-          "sizes": []
-        },
-        "padding": {
-          "unit": "px",
-          "top": "28",
-          "right": "28",
-          "bottom": "28",
-          "left": "28",
-          "isLinked": false
-        },
-        "background_background": "classic",
-        "background_color": "#FFFFFF",
-        "border_radius": {
-          "unit": "px",
-          "top": "18",
-          "right": "18",
-          "bottom": "18",
-          "left": "18",
-          "isLinked": true
-        },
-        "margin": {
-          "unit": "px",
-          "top": "0",
-          "right": "0",
-          "bottom": "18",
-          "left": "0",
-          "isLinked": false
-        }
-      }
-    },
-    {
-      "id": "tmsec06",
-      "elType": "container",
-      "isInner": false,
-      "elements": [
-        {
-          "id": "tmsec06h",
-          "elType": "widget",
-          "widgetType": "heading",
-          "isInner": false,
-          "settings": {
-            "title": "۶. نگهداری و امنیت اطلاعات",
-            "header_size": "h2",
-            "align": "right",
-            "title_color": "#142B3B",
-            "typography_typography": "custom",
-            "typography_font_family": "Vazirmatn",
-            "typography_font_size": {
-              "unit": "px",
-              "size": 24,
-              "sizes": []
-            },
-            "typography_font_weight": "700"
-          },
-          "elements": []
-        },
-        {
-          "id": "tmsec06t",
-          "elType": "widget",
-          "widgetType": "text-editor",
-          "isInner": false,
-          "settings": {
-            "editor": "<p>اطلاعات فقط تا زمانی نگهداری می‌شود که برای اهداف اعلام‌شده، ارائه خدمات، رسیدگی به اختلافات یا رعایت الزامات قانونی لازم باشد. مدت دقیق نگهداری به نوع داده و شرایط استفاده بستگی دارد: <strong>[مدت‌ها و معیارهای حذف اطلاعات را مشخص کنید]</strong>.</p><p>اقدامات متعارف فنی و سازمانی برای محافظت از داده‌ها در برابر دسترسی غیرمجاز، افشا، تغییر یا نابودی اتخاذ می‌شود؛ با این حال هیچ روش انتقال یا ذخیره‌سازی اطلاعات را نمی‌توان کاملاً بدون ریسک تضمین کرد.</p>",
-            "align": "right",
-            "text_color": "#536675",
-            "typography_typography": "custom",
-            "typography_font_family": "Vazirmatn",
-            "typography_font_size": {
-              "unit": "px",
-              "size": 15,
-              "sizes": []
-            },
-            "typography_line_height": {
-              "unit": "em",
-              "size": 2,
-              "sizes": []
-            }
-          },
-          "elements": []
-        }
-      ],
-      "settings": {
-        "content_width": "boxed",
-        "flex_direction": "column",
-        "flex_gap": {
-          "unit": "px",
-          "size": 14,
-          "sizes": []
-        },
-        "padding": {
-          "unit": "px",
-          "top": "28",
-          "right": "28",
-          "bottom": "28",
-          "left": "28",
-          "isLinked": false
-        },
-        "background_background": "classic",
-        "background_color": "#FFFFFF",
-        "border_radius": {
-          "unit": "px",
-          "top": "18",
-          "right": "18",
-          "bottom": "18",
-          "left": "18",
-          "isLinked": true
-        },
-        "margin": {
-          "unit": "px",
-          "top": "0",
-          "right": "0",
-          "bottom": "18",
-          "left": "0",
-          "isLinked": false
-        }
-      }
-    },
-    {
-      "id": "tmsec07",
-      "elType": "container",
-      "isInner": false,
-      "elements": [
-        {
-          "id": "tmsec07h",
-          "elType": "widget",
-          "widgetType": "heading",
-          "isInner": false,
-          "settings": {
-            "title": "۷. حقوق و انتخاب‌های شما",
-            "header_size": "h2",
-            "align": "right",
-            "title_color": "#142B3B",
-            "typography_typography": "custom",
-            "typography_font_family": "Vazirmatn",
-            "typography_font_size": {
-              "unit": "px",
-              "size": 24,
-              "sizes": []
-            },
-            "typography_font_weight": "700"
-          },
-          "elements": []
-        },
-        {
-          "id": "tmsec07t",
-          "elType": "widget",
-          "widgetType": "text-editor",
-          "isInner": false,
-          "settings": {
-            "editor": "<p>با توجه به قوانین قابل اعمال و شرایط درخواست، ممکن است بتوانید درخواست دسترسی به اطلاعات، اصلاح داده‌های نادرست، حذف اطلاعات، محدودسازی یا مخالفت با برخی پردازش‌ها، دریافت نسخه‌ای از داده‌ها یا پس‌گرفتن رضایت را مطرح کنید. حذف برخی اطلاعات ممکن است بر امکان استفاده از بخشی از خدمات اثر بگذارد یا به‌دلیل تعهد قانونی قابل انجام نباشد.</p><p>برای ثبت درخواست، از راه ارتباطی انتهای صفحه استفاده کنید. برای حفاظت از حساب، ممکن است پیش از اقدام هویت شما بررسی شود.</p>",
-            "align": "right",
-            "text_color": "#536675",
-            "typography_typography": "custom",
-            "typography_font_family": "Vazirmatn",
-            "typography_font_size": {
-              "unit": "px",
-              "size": 15,
-              "sizes": []
-            },
-            "typography_line_height": {
-              "unit": "em",
-              "size": 2,
-              "sizes": []
-            }
-          },
-          "elements": []
-        }
-      ],
-      "settings": {
-        "content_width": "boxed",
-        "flex_direction": "column",
-        "flex_gap": {
-          "unit": "px",
-          "size": 14,
-          "sizes": []
-        },
-        "padding": {
-          "unit": "px",
-          "top": "28",
-          "right": "28",
-          "bottom": "28",
-          "left": "28",
-          "isLinked": false
-        },
-        "background_background": "classic",
-        "background_color": "#FFFFFF",
-        "border_radius": {
-          "unit": "px",
-          "top": "18",
-          "right": "18",
-          "bottom": "18",
-          "left": "18",
-          "isLinked": true
-        },
-        "margin": {
-          "unit": "px",
-          "top": "0",
-          "right": "0",
-          "bottom": "18",
-          "left": "0",
-          "isLinked": false
-        }
-      }
-    },
-    {
-      "id": "tmsec08",
-      "elType": "container",
-      "isInner": false,
-      "elements": [
-        {
-          "id": "tmsec08h",
-          "elType": "widget",
-          "widgetType": "heading",
-          "isInner": false,
-          "settings": {
-            "title": "۸. حریم خصوصی کودکان",
-            "header_size": "h2",
-            "align": "right",
-            "title_color": "#142B3B",
-            "typography_typography": "custom",
-            "typography_font_family": "Vazirmatn",
-            "typography_font_size": {
-              "unit": "px",
-              "size": 24,
-              "sizes": []
-            },
-            "typography_font_weight": "700"
-          },
-          "elements": []
-        },
-        {
-          "id": "tmsec08t",
-          "elType": "widget",
-          "widgetType": "text-editor",
-          "isInner": false,
-          "settings": {
-            "editor": "<p>این سرویس برای استفاده مستقل کودکان طراحی نشده است. اگر متوجه شویم اطلاعات شخصی کودک بدون مجوز قانونی لازم در اختیار ما قرار گرفته، اقدامات متناسب برای بررسی و حذف آن انجام خواهیم داد. والدین یا سرپرستان می‌توانند از طریق راه ارتباطی زیر با ما تماس بگیرند.</p>",
-            "align": "right",
-            "text_color": "#536675",
-            "typography_typography": "custom",
-            "typography_font_family": "Vazirmatn",
-            "typography_font_size": {
-              "unit": "px",
-              "size": 15,
-              "sizes": []
-            },
-            "typography_line_height": {
-              "unit": "em",
-              "size": 2,
-              "sizes": []
-            }
-          },
-          "elements": []
-        }
-      ],
-      "settings": {
-        "content_width": "boxed",
-        "flex_direction": "column",
-        "flex_gap": {
-          "unit": "px",
-          "size": 14,
-          "sizes": []
-        },
-        "padding": {
-          "unit": "px",
-          "top": "28",
-          "right": "28",
-          "bottom": "28",
-          "left": "28",
-          "isLinked": false
-        },
-        "background_background": "classic",
-        "background_color": "#FFFFFF",
-        "border_radius": {
-          "unit": "px",
-          "top": "18",
-          "right": "18",
-          "bottom": "18",
-          "left": "18",
-          "isLinked": true
-        },
-        "margin": {
-          "unit": "px",
-          "top": "0",
-          "right": "0",
-          "bottom": "18",
-          "left": "0",
-          "isLinked": false
-        }
-      }
-    },
-    {
-      "id": "tmsec09",
-      "elType": "container",
-      "isInner": false,
-      "elements": [
-        {
-          "id": "tmsec09h",
-          "elType": "widget",
-          "widgetType": "heading",
-          "isInner": false,
-          "settings": {
-            "title": "۹. انتقال برون‌مرزی اطلاعات و تغییرات سیاست",
-            "header_size": "h2",
-            "align": "right",
-            "title_color": "#142B3B",
-            "typography_typography": "custom",
-            "typography_font_family": "Vazirmatn",
-            "typography_font_size": {
-              "unit": "px",
-              "size": 24,
-              "sizes": []
-            },
-            "typography_font_weight": "700"
-          },
-          "elements": []
-        },
-        {
-          "id": "tmsec09t",
-          "elType": "widget",
-          "widgetType": "text-editor",
-          "isInner": false,
-          "settings": {
-            "editor": "<p>بسته به محل میزبانی سرورها و ارائه‌دهندگان خدمات، ممکن است اطلاعات در کشورهایی غیر از محل اقامت شما پردازش شود. پیش از انتشار، کشورها و سازوکارهای قانونی انتقال داده را در صورت کاربرد مشخص کنید: <strong>[کشورها و مبنای انتقال، در صورت وجود]</strong>.</p><p>ممکن است این سیاست در اثر تغییر خدمات یا الزامات قانونی به‌روزرسانی شود. نسخه جدید همراه با تاریخ به‌روزرسانی در همین صفحه منتشر خواهد شد.</p>",
-            "align": "right",
-            "text_color": "#536675",
-            "typography_typography": "custom",
-            "typography_font_family": "Vazirmatn",
-            "typography_font_size": {
-              "unit": "px",
-              "size": 15,
-              "sizes": []
-            },
-            "typography_line_height": {
-              "unit": "em",
-              "size": 2,
-              "sizes": []
-            }
-          },
-          "elements": []
-        }
-      ],
-      "settings": {
-        "content_width": "boxed",
-        "flex_direction": "column",
-        "flex_gap": {
-          "unit": "px",
-          "size": 14,
-          "sizes": []
-        },
-        "padding": {
-          "unit": "px",
-          "top": "28",
-          "right": "28",
-          "bottom": "28",
-          "left": "28",
-          "isLinked": false
-        },
-        "background_background": "classic",
-        "background_color": "#FFFFFF",
-        "border_radius": {
-          "unit": "px",
-          "top": "18",
-          "right": "18",
-          "bottom": "18",
-          "left": "18",
-          "isLinked": true
-        },
-        "margin": {
-          "unit": "px",
-          "top": "0",
-          "right": "0",
-          "bottom": "18",
-          "left": "0",
-          "isLinked": false
-        }
-      }
-    },
-    {
-      "id": "tmcontact10",
-      "elType": "container",
-      "isInner": false,
-      "elements": [
-        {
-          "id": "tmh010",
-          "elType": "widget",
-          "widgetType": "heading",
-          "isInner": false,
-          "settings": {
-            "title": "۱۰. ارتباط با ما",
-            "header_size": "h2",
-            "align": "right",
-            "title_color": "#142B3B",
-            "typography_typography": "custom",
-            "typography_font_family": "Vazirmatn",
-            "typography_font_size": {
-              "unit": "px",
-              "size": 24,
-              "sizes": []
-            },
-            "typography_font_weight": "700"
-          },
-          "elements": []
-        },
-        {
-          "id": "tmt010",
-          "elType": "widget",
-          "widgetType": "text-editor",
-          "isInner": false,
-          "settings": {
-            "editor": "<p>برای پرسش یا درخواست مرتبط با حریم خصوصی و اطلاعات شخصی با ما تماس بگیرید:</p><p><strong>مالک یا مسئول سرویس:</strong> [نام شخص یا شرکت]<br><strong>ایمیل:</strong> [ایمیل رسمی حریم خصوصی]<br><strong>نشانی:</strong> [نشانی پستی، در صورت نیاز]<br><strong>قانون و مرجع رسیدگی:</strong> [کشور و اطلاعات مربوط، پس از بررسی حقوقی]</p><p>لطفاً اطلاعات حساس مانند رمز عبور را در ایمیل ارسال نکنید.</p>",
-            "align": "right",
-            "text_color": "#536675",
-            "typography_typography": "custom",
-            "typography_font_family": "Vazirmatn",
-            "typography_font_size": {
-              "unit": "px",
-              "size": 15,
-              "sizes": []
-            },
-            "typography_line_height": {
-              "unit": "em",
-              "size": 2,
-              "sizes": []
-            }
-          },
-          "elements": []
-        }
-      ],
-      "settings": {
-        "content_width": "boxed",
-        "flex_direction": "column",
-        "flex_gap": {
-          "unit": "px",
-          "size": 14,
-          "sizes": []
-        },
-        "padding": {
-          "unit": "px",
-          "top": "32",
-          "right": "30",
-          "bottom": "32",
-          "left": "30"
-        },
-        "background_background": "classic",
-        "background_color": "#F1F6F8",
-        "border_radius": {
-          "unit": "px",
-          "top": "18",
-          "right": "18",
-          "bottom": "18",
-          "left": "18",
-          "isLinked": true
         }
       }
     }
